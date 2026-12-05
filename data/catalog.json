@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T05:19:20.867277+00:00",
+  "generated_at": "2026-12-05T13:27:46.354858+00:00",
   "source": "discord-detectable",
-  "count": 25573,
+  "count": 25585,
   "games": [
     {
       "id": "1440131275427020890",
@@ -827,12 +827,12 @@
       "name": "2XKO",
       "executables": [
         {
-          "name": "2xko/live/lion/binaries/win64/lion.exe",
+          "name": "2xko/live/lion/binaries/win64/lion-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "2xko/live/lion/binaries/win64/lion-win64-shipping.exe",
+          "name": "2xko/live/lion/binaries/win64/lion.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -1275,12 +1275,12 @@
       "name": "7 Days to Die",
       "executables": [
         {
-          "name": "7daystodie_eac.exe",
+          "name": "7daystodie.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "7daystodie.exe",
+          "name": "7daystodie_eac.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -1871,12 +1871,12 @@
       "name": "A Hat in Time",
       "executables": [
         {
-          "name": "binaries/modmanager.exe",
+          "name": "hatintimegame.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "hatintimegame.exe",
+          "name": "binaries/modmanager.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -2109,12 +2109,12 @@
       "name": "A Plague Tale: Requiem",
       "executables": [
         {
-          "name": "aplaguetalerequiem/aplaguetalerequiem_x64.exe",
+          "name": "a plague tale requiem/aplaguetalerequiem_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "a plague tale requiem/aplaguetalerequiem_x64.exe",
+          "name": "aplaguetalerequiem/aplaguetalerequiem_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -3926,12 +3926,12 @@
       "name": "Age of Conan",
       "executables": [
         {
-          "name": "ageofconan.exe",
+          "name": "ageofconandx10.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "ageofconandx10.exe",
+          "name": "ageofconan.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -3980,7 +3980,7 @@
       "name": "Age of Empires II: Definitive Edition",
       "executables": [
         {
-          "name": "age of empires ii definitive edition/aoe2de_s.exe",
+          "name": "aoe2de_s.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -3990,7 +3990,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "aoe2de_s.exe",
+          "name": "age of empires ii definitive edition/aoe2de_s.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -4006,12 +4006,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "aok hd.exe",
+          "name": "empires2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "empires2.exe",
+          "name": "aok hd.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -4022,12 +4022,12 @@
       "name": "Age of Empires III: Complete Collection",
       "executables": [
         {
-          "name": "age3.exe",
+          "name": "age3y.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "age3y.exe",
+          "name": "age3.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -5200,13 +5200,13 @@
       "name": "Albion Online",
       "executables": [
         {
-          "name": "albion-online.exe",
-          "os": "win32",
+          "name": "albion-online.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
-          "name": "albion-online.app",
-          "os": "darwin",
+          "name": "albion-online.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -5601,12 +5601,12 @@
       "name": "Aliens vs. Predator",
       "executables": [
         {
-          "name": "avp3.exe",
+          "name": "avp_dx11.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "avp_dx11.exe",
+          "name": "avp3.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -6322,12 +6322,12 @@
       "name": "America's Army: Proving Grounds",
       "executables": [
         {
-          "name": "aagame.exe",
+          "name": "binaries/pbsvc_pg.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "binaries/pbsvc_pg.exe",
+          "name": "aagame.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -6617,22 +6617,22 @@
       "name": "Among Us",
       "executables": [
         {
-          "name": "among us - copy/among us.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "among us - tou/among us.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "among us/among us.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
+          "name": "among us - copy/among us.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "among us - kopie/among us.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "among us - tou/among us.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -6731,6 +6731,11 @@
       ]
     },
     {
+      "id": "1578622494103969883",
+      "name": "An Eggcellent Sorting Game",
+      "executables": []
+    },
+    {
       "id": "1449600815919796426",
       "name": "An Eggstremely Hard Game",
       "executables": []
@@ -6760,12 +6765,12 @@
       "name": "Anarchy Online",
       "executables": [
         {
-          "name": "anarchy.exe",
+          "name": "anarchyonline.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "anarchyonline.exe",
+          "name": "anarchy.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -8110,12 +8115,12 @@
       "name": "APB Reloaded",
       "executables": [
         {
-          "name": "apb.exe",
+          "name": "apblauncher.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "apblauncher.exe",
+          "name": "apb.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -8200,17 +8205,17 @@
       "name": "Apex Legends",
       "executables": [
         {
+          "name": "r5apex_dx12.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "apex/r5apex_dx12.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "apex legends/r5apex.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "r5apex_dx12.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -9664,7 +9669,7 @@
       "name": "ARK: Survival Evolved",
       "executables": [
         {
-          "name": "shootergame_be.exe",
+          "name": "win64/shootergameserver.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -9674,12 +9679,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "win64/shootergameserver.exe",
+          "name": "shootergame.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "shootergame.exe",
+          "name": "shootergame_be.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -9774,7 +9779,7 @@
       "name": "ArmA 2: Operation Arrowhead",
       "executables": [
         {
-          "name": "baf/datacachepreprocessor.exe",
+          "name": "arma2oa_be.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -9784,12 +9789,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "arma2oa_be.exe",
+          "name": "arma 2 operation arrowhead/arma2oa.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "arma 2 operation arrowhead/arma2oa.exe",
+          "name": "baf/datacachepreprocessor.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -9821,12 +9826,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "arma reforger/armareforger_be.exe",
+          "name": "arma reforger/armareforgersteam.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "arma reforger/armareforgersteam.exe",
+          "name": "arma reforger/armareforger_be.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -10183,12 +10188,12 @@
       "name": "Artifact Seeker: Resurrection",
       "executables": [
         {
-          "name": "artifact seekerlegend of aurorium/artifactseeker.exe",
+          "name": "artifact seekerprologue/artifactseeker.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "artifact seekerprologue/artifactseeker.exe",
+          "name": "artifact seekerlegend of aurorium/artifactseeker.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -10339,12 +10344,12 @@
       "name": "Ascension: Deckbuilding Game",
       "executables": [
         {
-          "name": "ascensiongame.exe",
+          "name": "ascension.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "ascension.exe",
+          "name": "ascensiongame.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -10510,6 +10515,11 @@
       "executables": []
     },
     {
+      "id": "1578622470494228634",
+      "name": "Ashram Online",
+      "executables": []
+    },
+    {
       "id": "1253665848359387268",
       "name": "ASKA",
       "executables": [
@@ -10641,12 +10651,12 @@
       "name": "Assassin's Creed III",
       "executables": [
         {
-          "name": "ac3mp.exe",
+          "name": "ac3sp.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "ac3sp.exe",
+          "name": "ac3mp.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -10695,12 +10705,12 @@
       "name": "Assassin's Creed Mirage",
       "executables": [
         {
-          "name": "assassin's creed mirage/acmirage.exe",
+          "name": "assassinscreedmirage/acmirage.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "assassinscreedmirage/acmirage.exe",
+          "name": "assassin's creed mirage/acmirage.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -10895,17 +10905,22 @@
       "name": "Assetto Corsa",
       "executables": [
         {
-          "name": "assettocorsa/acs.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "server/acservermanager.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "assettocorsa.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "editor/kseditor.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "assettocorsa/jsgme.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -10920,12 +10935,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "editor/kseditor.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "assettocorsa/jsgme.exe",
+          "name": "assettocorsa/acs.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -11931,12 +11941,12 @@
       "name": "Aura Kingdom",
       "executables": [
         {
-          "name": "aura kingdom/launcher.exe",
+          "name": "aura kingdom/_launcher.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "aura kingdom/_launcher.exe",
+          "name": "aura kingdom/launcher.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -12394,12 +12404,12 @@
       "name": "Avowed",
       "executables": [
         {
-          "name": "wingdk/avowed-wingdk-shipping.exe",
+          "name": "win64/avowed-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "win64/avowed-win64-shipping.exe",
+          "name": "wingdk/avowed-wingdk-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -13545,7 +13555,7 @@
       "name": "Baldur's Gate III",
       "executables": [
         {
-          "name": "bin/bg3_dx11.exe",
+          "name": "larilauncher.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -13555,7 +13565,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "larilauncher.exe",
+          "name": "bin/bg3_dx11.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -15120,22 +15130,22 @@
       "name": "Battlefield 6",
       "executables": [
         {
-          "name": "battlefield 6 event/bf6event.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "bf6event.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "eaanticheat.gameservicelauncer.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
+          "name": "battlefield 6 event/bf6event.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "battlefield 6/bf6.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "bf6event.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -15178,12 +15188,12 @@
       "name": "Battlefield: Bad Company 2",
       "executables": [
         {
-          "name": "punkbuster/pbsvc_bc2.exe",
+          "name": "bfbc2game.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "bfbc2game.exe",
+          "name": "punkbuster/pbsvc_bc2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -15539,12 +15549,12 @@
       "name": "BeamNG.drive",
       "executables": [
         {
-          "name": "beamng.drive.x64.exe",
+          "name": "beamng.drive.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "beamng.drive.exe",
+          "name": "beamng.drive.x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -17391,12 +17401,12 @@
       "name": "BioShock Remastered",
       "executables": [
         {
-          "name": "bioshock.exe",
+          "name": "bioshockhd.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "bioshockhd.exe",
+          "name": "bioshock.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -18077,12 +18087,12 @@
       "name": "Blacklight: Retribution",
       "executables": [
         {
-          "name": "foxgame-win32-shipping.exe",
+          "name": "win32/foxgame-win32-shipping_be.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "win32/foxgame-win32-shipping_be.exe",
+          "name": "foxgame-win32-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -18226,12 +18236,12 @@
       "name": "Blade & Soul",
       "executables": [
         {
-          "name": "playbns.exe",
+          "name": "bns/bin64/client.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "bns/bin64/client.exe",
+          "name": "playbns.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -19631,12 +19641,12 @@
       "name": "Bloons Adventure Time TD",
       "executables": [
         {
-          "name": "bloons adventure time td/btdadventuretime.exe",
+          "name": "btdadventuretime.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "btdadventuretime.exe",
+          "name": "bloons adventure time td/btdadventuretime.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -19690,12 +19700,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "bloonstd6/bloonstd6.exe",
+          "name": "cleaner/cleaner-btd6.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "cleaner/cleaner-btd6.exe",
+          "name": "bloonstd6/bloonstd6.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -19801,7 +19811,7 @@
       "name": "Blue Protocol: Star Resonance",
       "executables": [
         {
-          "name": "blueprotocolstarresolw5ks/bpsr_epic.exe",
+          "name": "bpsr/bpsr_steam.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -19811,7 +19821,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "bpsr/bpsr_steam.exe",
+          "name": "blueprotocolstarresolw5ks/bpsr_epic.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -20691,12 +20701,12 @@
       "name": "Borderlands",
       "executables": [
         {
-          "name": "borderlands/borderlands.exe",
+          "name": "binaries/borderlands.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "binaries/borderlands.exe",
+          "name": "borderlands/borderlands.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -20914,11 +20924,6 @@
     {
       "id": "1428171627316908053",
       "name": "Botany Manor",
-      "executables": []
-    },
-    {
-      "id": "1442721500196241579",
-      "name": "Botsu",
       "executables": []
     },
     {
@@ -21530,12 +21535,12 @@
       "name": "Brawlhalla",
       "executables": [
         {
-          "name": "brawlhalla.exe",
-          "os": "win32",
+          "name": "brawlhalla.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
-          "name": "brawlhalla/brawlhalla.exe",
+          "name": "brawlhalla.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -21545,8 +21550,8 @@
           "source": "discord-detectable"
         },
         {
-          "name": "brawlhalla.app",
-          "os": "darwin",
+          "name": "brawlhalla/brawlhalla.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -23826,12 +23831,12 @@
       "name": "CABAL Online",
       "executables": [
         {
-          "name": "cabal.exe",
+          "name": "cabalmain.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "cabalmain.exe",
+          "name": "cabal.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -24128,12 +24133,12 @@
       "name": "Call of Duty 2",
       "executables": [
         {
-          "name": "cod2sp_s.exe",
+          "name": "cod2mp_s.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "cod2mp_s.exe",
+          "name": "cod2sp_s.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -24175,12 +24180,12 @@
       "name": "Call of Duty: Black Ops",
       "executables": [
         {
-          "name": "t6sp.exe",
+          "name": "blackops.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "blackops.exe",
+          "name": "t6sp.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -24218,12 +24223,12 @@
       "name": "Call of Duty: Black Ops 7",
       "executables": [
         {
-          "name": "cod25-cod.exe",
+          "name": "sp25-cod.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "sp25-cod.exe",
+          "name": "cod25-cod.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -24234,12 +24239,12 @@
       "name": "Call of Duty: Black Ops Cold War",
       "executables": [
         {
-          "name": "blackopscoldwar.exe",
+          "name": "call of duty black ops cold war/blackopscoldwar.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "call of duty black ops cold war/blackopscoldwar.exe",
+          "name": "blackopscoldwar.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -24250,12 +24255,12 @@
       "name": "Call of Duty: Black Ops II",
       "executables": [
         {
-          "name": "t6sp.exe",
+          "name": "t6zm.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "call of duty black ops ii/t6mp.exe",
+          "name": "t6sp.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -24265,7 +24270,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "t6zm.exe",
+          "name": "call of duty black ops ii/t6mp.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -24308,12 +24313,12 @@
       "name": "Call of Duty: Infinite Warfare",
       "executables": [
         {
-          "name": "call of duty - infinite warfare/iw7_ship.exe",
+          "name": "iw7_ship.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "iw7_ship.exe",
+          "name": "call of duty - infinite warfare/iw7_ship.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -24335,12 +24340,12 @@
       "name": "Call of Duty: Modern Warfare 2",
       "executables": [
         {
-          "name": "iw4mp.exe",
+          "name": "iw4sp.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "iw4sp.exe",
+          "name": "iw4mp.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -24362,12 +24367,12 @@
       "name": "Call of Duty: Modern Warfare 3",
       "executables": [
         {
-          "name": "iw5mp.exe",
+          "name": "iw5sp.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "iw5sp.exe",
+          "name": "iw5mp.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -24404,12 +24409,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "call of duty hq/sp22/sp22-cod.exe",
+          "name": "_retail_/cod22/cod22-cod.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "_retail_/cod22/cod22-cod.exe",
+          "name": "call of duty hq/sp22/sp22-cod.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -24420,12 +24425,7 @@
       "name": "Call of Duty: Modern Warfare III",
       "executables": [
         {
-          "name": "mp23/mp23-cod.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "cod23/cod23-cod.exe",
+          "name": "sp23/sp23-cod.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -24435,7 +24435,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "sp23/sp23-cod.exe",
+          "name": "mp23/mp23-cod.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "cod23/cod23-cod.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -24489,7 +24494,7 @@
       "name": "Call of Duty: World at War",
       "executables": [
         {
-          "name": "codwaw.exe",
+          "name": "codwawmp.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -24499,7 +24504,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "codwawmp.exe",
+          "name": "codwaw.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -25486,13 +25491,13 @@
       "name": "Card Hunter",
       "executables": [
         {
-          "name": "cardhunter.app",
-          "os": "darwin",
+          "name": "cardhunter.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "cardhunter.exe",
-          "os": "win32",
+          "name": "cardhunter.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -25691,13 +25696,13 @@
       "name": "Cargo Commander",
       "executables": [
         {
-          "name": "cargocommander.app",
-          "os": "darwin",
+          "name": "cargocommander.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "cargocommander.exe",
-          "os": "win32",
+          "name": "cargocommander.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -25916,6 +25921,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1578622522327568519",
+      "name": "Carrot Planet",
+      "executables": []
     },
     {
       "id": "1124356630776139816",
@@ -31970,12 +31980,12 @@
       "name": "Command & Conquer: Red Alert 3",
       "executables": [
         {
-          "name": "command and conquer red alert 3/ra3.exe",
+          "name": "ra3ep1.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "ra3ep1.exe",
+          "name": "command and conquer red alert 3/ra3.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -32298,12 +32308,12 @@
       "name": "Conan Exiles",
       "executables": [
         {
-          "name": "conansandbox_be.exe",
+          "name": "conansandbox.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "conansandbox.exe",
+          "name": "conansandbox_be.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -32827,7 +32837,7 @@
       "name": "Control",
       "executables": [
         {
-          "name": "control/control_dx11.exe",
+          "name": "control_dx11.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -32837,7 +32847,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "control_dx11.exe",
+          "name": "control/control_dx11.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -33748,8 +33758,8 @@
       "name": "Counter-Strike: Global Offensive",
       "executables": [
         {
-          "name": "csgo_linux64",
-          "os": "linux",
+          "name": "csgo_osx64.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
@@ -33758,8 +33768,8 @@
           "source": "discord-detectable"
         },
         {
-          "name": "csgo_osx64.app",
-          "os": "darwin",
+          "name": "csgo_linux64",
+          "os": "linux",
           "source": "discord-detectable"
         }
       ]
@@ -34008,12 +34018,12 @@
       "name": "Crab Champions",
       "executables": [
         {
-          "name": "crabchampions-win64-shipping.exe",
+          "name": "win64/crabchampions-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "win64/crabchampions-win64-shipping.exe",
+          "name": "crabchampions-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -34200,12 +34210,12 @@
       "name": "Crash Bandicoot N. Sane Trilogy",
       "executables": [
         {
-          "name": "crash bandicoot - n sane trilogy/crashbandicootnsanetrilogy.exe",
+          "name": "crashbandicootnsanetrilogy.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "crashbandicootnsanetrilogy.exe",
+          "name": "crash bandicoot - n sane trilogy/crashbandicootnsanetrilogy.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -34455,6 +34465,11 @@
     {
       "id": "1442739046655721482",
       "name": "Crazy Trucks",
+      "executables": []
+    },
+    {
+      "id": "1578622508695949354",
+      "name": "Crazy Volleyball",
       "executables": []
     },
     {
@@ -35294,12 +35309,12 @@
       "name": "Crossout Remastered",
       "executables": [
         {
-          "name": "crossout-d3d9.exe",
+          "name": "crossout.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "crossout.exe",
+          "name": "crossout-d3d9.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -37750,12 +37765,12 @@
       "name": "DARK SOULS II: Scholar of the First Sin",
       "executables": [
         {
-          "name": "darksoulsii.exe",
+          "name": "game/x360ce_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "game/x360ce_x64.exe",
+          "name": "darksoulsii.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -37803,17 +37818,17 @@
           "source": "discord-detectable"
         },
         {
+          "name": "darksouls.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "darksoulsremastered.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "dark souls remastered/enemyrandomizer.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "darksouls.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -37882,12 +37897,12 @@
       "name": "Darkest Dungeon",
       "executables": [
         {
-          "name": "_windows/darkest.exe",
+          "name": "darkest.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "darkest.exe",
+          "name": "_windows/darkest.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -37903,17 +37918,17 @@
       "name": "Darkest Hour: A Hearts of Iron Game",
       "executables": [
         {
-          "name": "darkest houren.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "darkest hour.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "darkest hourkr.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "darkest houren.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -38049,12 +38064,12 @@
       "name": "Darksiders: Warmastered Edition",
       "executables": [
         {
-          "name": "darksiderspc.exe",
+          "name": "darksiders1.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "darksiders1.exe",
+          "name": "darksiderspc.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -38521,12 +38536,12 @@
       "name": "Day of Infamy",
       "executables": [
         {
-          "name": "dayofinfamy_be.exe",
+          "name": "dayofinfamy.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "dayofinfamy.exe",
+          "name": "dayofinfamy_be.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -38684,12 +38699,12 @@
       "name": "DCS World",
       "executables": [
         {
-          "name": "bin/dcs.exe",
+          "name": "dcs.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "dcs.exe",
+          "name": "bin/dcs.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -38790,17 +38805,17 @@
       "name": "Dead by Daylight",
       "executables": [
         {
+          "name": "deadbydaylight.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "dead by daylight/deadbydaylight.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "deadbydaylight-win64-shipping.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "deadbydaylight.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -38994,12 +39009,12 @@
       "name": "Dead Island: Riptide - Definitive Edition",
       "executables": [
         {
-          "name": "deadislandriptidegame.exe",
+          "name": "deadislandgame_x86_rwdi.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "deadislandgame_x86_rwdi.exe",
+          "name": "deadislandriptidegame.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -39927,12 +39942,12 @@
       "name": "Death Stranding: Director's Cut",
       "executables": [
         {
-          "name": "ds.exe",
+          "name": "death stranding/ds.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "death stranding/ds.exe",
+          "name": "ds.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -40787,12 +40802,12 @@
       "name": "Defiance",
       "executables": [
         {
-          "name": "defiance/glyphclientapp.exe",
+          "name": "defiance.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "defiance.exe",
+          "name": "defiance/glyphclientapp.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -41034,17 +41049,17 @@
       "name": "Delta Force",
       "executables": [
         {
-          "name": "launcher/df_launcher_global.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "df_garena/deltaforceclient.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "launcher/df_launcher.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "launcher/df_launcher_global.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -42211,12 +42226,12 @@
       "name": "Deus Ex: Human Revolution - Director's Cut",
       "executables": [
         {
-          "name": "dxhrdc.exe",
+          "name": "dxhr.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "dxhr.exe",
+          "name": "dxhrdc.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -42323,17 +42338,17 @@
           "source": "discord-detectable"
         },
         {
+          "name": "devimaycry4.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "devilmaycry4_dx10.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "devilmaycry4_dx9.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "devimaycry4.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -42385,12 +42400,12 @@
       "name": "Devilian",
       "executables": [
         {
-          "name": "devilian.exe",
+          "name": "devilian/glyphclientapp.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "devilian/glyphclientapp.exe",
+          "name": "devilian.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -42502,12 +42517,12 @@
       "name": "Diablo II",
       "executables": [
         {
-          "name": "diablo ii/game.exe",
+          "name": "diablo ii.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "diablo ii.exe",
+          "name": "diablo ii/game.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -42539,13 +42554,13 @@
           "source": "discord-detectable"
         },
         {
-          "name": "diablo iii.app",
-          "os": "darwin",
+          "name": "diablo iii.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "diablo iii.exe",
-          "os": "win32",
+          "name": "diablo iii.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -42602,12 +42617,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "diadraempty154lw.exe",
+          "name": "diadraempty.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "diadraempty.exe",
+          "name": "diadraempty154lw.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -43048,12 +43063,12 @@
       "name": "Digimon Masters Online",
       "executables": [
         {
-          "name": "digimon masters online - steam/gdmo.exe",
+          "name": "dmlauncher.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "dmlauncher.exe",
+          "name": "digimon masters online - steam/gdmo.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -44857,13 +44872,13 @@
       "name": "Doki Doki Literature Club!",
       "executables": [
         {
-          "name": "ddlc.exe",
-          "os": "win32",
+          "name": "doki doki literature club.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
-          "name": "doki doki literature club.app",
-          "os": "darwin",
+          "name": "ddlc.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -45295,12 +45310,12 @@
       "name": "Don't Starve",
       "executables": [
         {
-          "name": "dontstarve_steam.exe",
+          "name": "dontstarve.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "dontstarve.exe",
+          "name": "dontstarve_steam.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -45652,12 +45667,12 @@
       "name": "Doomsday: Last Survivors",
       "executables": [
         {
-          "name": "doomsday last survivors/doomsday.exe",
+          "name": "doomsdaylastsurvivors/doomsday.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "doomsdaylastsurvivors/doomsday.exe",
+          "name": "doomsday last survivors/doomsday.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -45801,17 +45816,17 @@
       "name": "Dota 2",
       "executables": [
         {
+          "name": "osx64/dota2.app",
+          "os": "darwin",
+          "source": "discord-detectable"
+        },
+        {
           "name": "dota2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "dota_osx.app",
-          "os": "darwin",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "osx64/dota2.app",
           "os": "darwin",
           "source": "discord-detectable"
         }
@@ -46243,7 +46258,7 @@
       "name": "Dragon Age: Origins - Ultimate Edition",
       "executables": [
         {
-          "name": "daorigins.exe",
+          "name": "redist/dauservicesetup_steam.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -46253,12 +46268,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "redist/dauservicesetup_steam.exe",
+          "name": "bin_ship/daoriginsconfig.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "bin_ship/daoriginsconfig.exe",
+          "name": "daorigins.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -46383,21 +46398,6 @@
       "name": "Dragon Ball: Xenoverse 2",
       "executables": [
         {
-          "name": "db xenoverse 2/start.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "db xenoverse 2/xv2ins.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "db xenoverse 2/xv2characreat.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "xv2ins/xv2ins.exe",
           "os": "win32",
           "source": "discord-detectable"
@@ -46408,7 +46408,22 @@
           "source": "discord-detectable"
         },
         {
+          "name": "db xenoverse 2/xv2characreat.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "dbxv2.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "db xenoverse 2/start.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "db xenoverse 2/xv2ins.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -46897,12 +46912,12 @@
       "name": "DragonSword: Awakening",
       "executables": [
         {
-          "name": "dsclient-win64-shipping.exe",
+          "name": "dsclient.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "dsclient.exe",
+          "name": "dsclient-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -48621,6 +48636,11 @@
           "source": "discord-detectable"
         },
         {
+          "name": "win64/dunesandbox_be.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "win64/dunesandbox-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
@@ -48632,11 +48652,6 @@
         },
         {
           "name": "duneawakening/dunesandbox.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "win64/dunesandbox_be.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -48762,12 +48777,7 @@
       "name": "Dungeon Defenders II",
       "executables": [
         {
-          "name": "dungeon defenders 2/dundef2/binaries/win64/dungeondefenders.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "dungeon defenders 2/dundef2/binaries/win32/dungeondefenders.exe",
+          "name": "dungeon defenders 2/dundef2/binaries/win64/dundefgame.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -48777,7 +48787,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "dungeon defenders 2/dundef2/binaries/win64/dundefgame.exe",
+          "name": "dungeon defenders 2/dundef2/binaries/win32/dungeondefenders.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "dungeon defenders 2/dundef2/binaries/win64/dungeondefenders.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -49524,13 +49539,13 @@
       "name": "Dustforce DX",
       "executables": [
         {
-          "name": "dustforce.app",
-          "os": "darwin",
+          "name": "dustforce.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "dustforce.exe",
-          "os": "win32",
+          "name": "dustforce.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -49979,12 +49994,12 @@
       "name": "EA Sports FC 24",
       "executables": [
         {
-          "name": "ea sports fc 24/fc24_trial.exe",
+          "name": "ea sports fc 24/fc24.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "ea sports fc 24/fc24.exe",
+          "name": "ea sports fc 24/fc24_trial.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -50011,17 +50026,17 @@
       "name": "EA Sports FC 26",
       "executables": [
         {
-          "name": "ea sports fc 26/fc26_trial.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "ea sports fc 26/fc26.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "ea sports fc 26/fc26_showcase.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "ea sports fc 26/fc26_trial.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -51356,12 +51371,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "elitedangerous.exe",
+          "name": "elitedangerous64.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "elitedangerous64.exe",
+          "name": "elitedangerous.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -51403,12 +51418,12 @@
       "name": "Elsword",
       "executables": [
         {
-          "name": "data/x2.exe",
+          "name": "elsword.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "elsword.exe",
+          "name": "data/x2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -51794,12 +51809,12 @@
       "name": "Empire: Total War - Gold Edition",
       "executables": [
         {
-          "name": "empire.exe",
+          "name": "empire total war/empire.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "empire total war/empire.exe",
+          "name": "empire.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -53780,12 +53795,12 @@
       "name": "Euro Truck Simulator 2",
       "executables": [
         {
-          "name": "win_x64/eurotrucks2.exe",
+          "name": "eurotrucks2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "eurotrucks2.exe",
+          "name": "win_x64/eurotrucks2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -53806,12 +53821,12 @@
       "name": "Europa Universalis III",
       "executables": [
         {
-          "name": "eu3game.exe",
+          "name": "eu3.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "eu3.exe",
+          "name": "eu3game.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -53822,13 +53837,13 @@
       "name": "Europa Universalis IV",
       "executables": [
         {
-          "name": "eu4.app",
-          "os": "darwin",
+          "name": "eu4.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "eu4.exe",
-          "os": "win32",
+          "name": "eu4.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -53902,6 +53917,11 @@
       "name": "EVE Online",
       "executables": [
         {
+          "name": "eve online.app",
+          "os": "darwin",
+          "source": "discord-detectable"
+        },
+        {
           "name": "exefile.exe",
           "os": "win32",
           "source": "discord-detectable"
@@ -53909,11 +53929,6 @@
         {
           "name": "evelauncher.exe",
           "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "eve online.app",
-          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -54144,12 +54159,12 @@
       "name": "EverQuest",
       "executables": [
         {
-          "name": "eqgame.exe",
+          "name": "eqclient.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "eqclient.exe",
+          "name": "eqgame.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -55057,12 +55072,12 @@
       "name": "F.E.A.R.",
       "executables": [
         {
-          "name": "fearxp2/fearxp2.exe",
+          "name": "fear.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "fear.exe",
+          "name": "fearxp2/fearxp2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -55487,13 +55502,13 @@
       "name": "Factorio",
       "executables": [
         {
-          "name": "factorio",
-          "os": "linux",
+          "name": "factorio.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "factorio.exe",
-          "os": "win32",
+          "name": "factorio",
+          "os": "linux",
           "source": "discord-detectable"
         },
         {
@@ -55800,12 +55815,12 @@
       "name": "Fall Guys",
       "executables": [
         {
-          "name": "fallguys_client.exe",
+          "name": "fallguys_client_game.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "fallguys_client_game.exe",
+          "name": "fallguys_client.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -55949,12 +55964,12 @@
       "name": "Fallout 2",
       "executables": [
         {
-          "name": "fallout2.exe",
+          "name": "fallout2hr.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "fallout2hr.exe",
+          "name": "fallout2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -55970,7 +55985,7 @@
       "name": "Fallout 3: Game of the Year Edition",
       "executables": [
         {
-          "name": "fallout 3 goty/fallout3 - garden of eden creation kit.exe",
+          "name": "fallout 3 goty/games for windows live disabler.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -55980,17 +55995,17 @@
           "source": "discord-detectable"
         },
         {
-          "name": "fallout 3 goty/games for windows live disabler.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "fallout 3 goty/4gb_patch.exe",
+          "name": "fallout 3 goty/fallout3 - garden of eden creation kit.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "fallout3.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "fallout 3 goty/4gb_patch.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -58841,13 +58856,13 @@
       "name": "FINAL FANTASY XIV ONLINE",
       "executables": [
         {
-          "name": "boot/ffxivboot.exe",
+          "name": "ffxiv.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "ffxiv.exe",
-          "os": "win32",
+          "name": "final fantasy xiv.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
@@ -58856,8 +58871,8 @@
           "source": "discord-detectable"
         },
         {
-          "name": "final fantasy xiv.app",
-          "os": "darwin",
+          "name": "boot/ffxivboot.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -58899,17 +58914,17 @@
       "name": "FINAL FANTASY XVI",
       "executables": [
         {
+          "name": "finalfantasyxvi_demo/ffxvi_demo.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "final fantasy xvi/ffxvi.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "final fantasy xvi demo/ffxvi_demo.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "finalfantasyxvi_demo/ffxvi_demo.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -59899,12 +59914,12 @@
       "name": "Five Nights at Freddy's 4",
       "executables": [
         {
-          "name": "fivenightsatfreddys4/fivenightsatfreddys4.exe",
+          "name": "fivenightsatfreddys4/halloweenedition.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "fivenightsatfreddys4/halloweenedition.exe",
+          "name": "fivenightsatfreddys4/fivenightsatfreddys4.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -60119,12 +60134,12 @@
       "name": "Flash Flash Revolution",
       "executables": [
         {
-          "name": "r3air.exe",
+          "name": "ffr.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "ffr.exe",
+          "name": "r3air.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -60585,6 +60600,11 @@
     {
       "id": "1534773229024186549",
       "name": "Flow of War",
+      "executables": []
+    },
+    {
+      "id": "1578622537145782352",
+      "name": "Flowbound",
       "executables": []
     },
     {
@@ -61430,12 +61450,12 @@
       "name": "For Honor",
       "executables": [
         {
-          "name": "for honor/forhonor.exe",
+          "name": "forhonor.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "forhonor.exe",
+          "name": "for honor/forhonor.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -62170,12 +62190,12 @@
       "name": "Forza Horizon 5",
       "executables": [
         {
-          "name": "forzahorizon5.exe",
+          "name": "forzahorizon5/forzahorizon5.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "forzahorizon5/forzahorizon5.exe",
+          "name": "forzahorizon5.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -63327,12 +63347,12 @@
       "name": "Frontier",
       "executables": [
         {
-          "name": "frontier/client.jar",
+          "name": "frontier.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "frontier.exe",
+          "name": "frontier/client.jar",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -65275,17 +65295,12 @@
       "name": "Garry's Mod",
       "executables": [
         {
+          "name": "garrysmod/hl2.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "bin/gmad.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "hl2.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "win64/gmod.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -65295,7 +65310,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "garrysmod/hl2.exe",
+          "name": "win64/gmod.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "hl2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -66027,12 +66047,12 @@
       "name": "Geometry Dash",
       "executables": [
         {
-          "name": "geometrydash.exe",
+          "name": "geometry dash/geometrydash.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "geometry dash/geometrydash.exe",
+          "name": "geometrydash.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -68858,12 +68878,12 @@
       "name": "Grand Chase Classic",
       "executables": [
         {
-          "name": "grandchase.exe",
+          "name": "grandchase/grandchase.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "grandchase/grandchase.exe",
+          "name": "grandchase.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -68978,22 +68998,17 @@
       "name": "Grand Theft Auto V Legacy",
       "executables": [
         {
-          "name": "gta5.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "grand theft auto v/gta5_be.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "grand theft auto v/fivem.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "lspdfr/lspdfr configurator.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "installers/social-club-setup.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "gta5.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -69008,12 +69023,17 @@
           "source": "discord-detectable"
         },
         {
+          "name": "grand theft auto v/gta5_be.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "subprocess/fivem_gtaprocess.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "installers/social-club-setup.exe",
+          "name": "grand theft auto v/fivem.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -69311,12 +69331,12 @@
       "name": "Grav",
       "executables": [
         {
-          "name": "caggame-win64-shipping.exe",
+          "name": "caggameserver.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "caggameserver.exe",
+          "name": "caggame-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -69743,12 +69763,12 @@
       "name": "Grid 2",
       "executables": [
         {
-          "name": "grid2_avx.exe",
+          "name": "grid2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "grid2.exe",
+          "name": "grid2_avx.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -70163,12 +70183,12 @@
       "name": "Grounded 2",
       "executables": [
         {
-          "name": "wingrts/grounded2-wingrts-shipping.exe",
+          "name": "wingdk/grounded2-wingdk-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "wingdk/grounded2-wingdk-shipping.exe",
+          "name": "wingrts/grounded2-wingrts-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -70514,13 +70534,13 @@
       "name": "Guild Wars 2",
       "executables": [
         {
-          "name": "gw2.app",
-          "os": "darwin",
+          "name": "gw2.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "gw2-64.exe",
-          "os": "win32",
+          "name": "gw2.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
@@ -70529,7 +70549,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "gw2.exe",
+          "name": "gw2-64.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -70626,12 +70646,12 @@
       "name": "Guilty Gear Xrd: Revelator",
       "executables": [
         {
-          "name": "guilty gear xrd -revelator-/binaries/win32/bootggxrd.exe",
+          "name": "guiltygearxrd.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "guiltygearxrd.exe",
+          "name": "guilty gear xrd -revelator-/binaries/win32/bootggxrd.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -71067,13 +71087,13 @@
       "name": "Guns of Icarus Online",
       "executables": [
         {
-          "name": "gunsoficarusonline.exe",
-          "os": "win32",
+          "name": "gunsoficarusonline.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
-          "name": "gunsoficarusonline.app",
-          "os": "darwin",
+          "name": "gunsoficarusonline.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -71750,11 +71770,6 @@
       "name": "Half-Life 2",
       "executables": [
         {
-          "name": "hl2hl2.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": ">hl2.exe",
           "os": "win32",
           "source": "discord-detectable"
@@ -71762,6 +71777,11 @@
         {
           "name": ">hl2_osx",
           "os": "darwin",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "hl2hl2.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -72135,12 +72155,12 @@
       "name": "Halo: The Master Chief Collection",
       "executables": [
         {
-          "name": "win64/mcc-win64-shipping.exe",
+          "name": "mcc-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "mcc-win64-shipping.exe",
+          "name": "win64/mcc-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -72477,12 +72497,12 @@
       "name": "HANS",
       "executables": [
         {
-          "name": "win64/hans-win64-shipping.exe",
+          "name": "hans/hans.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "hans/hans.exe",
+          "name": "win64/hans-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -73294,12 +73314,12 @@
       "name": "Hawken",
       "executables": [
         {
-          "name": "hawkengame-win32-shipping.exe",
+          "name": "hawkengame-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "hawkengame-win64-shipping.exe",
+          "name": "hawkengame-win32-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -73648,12 +73668,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "hoi3game.exe",
+          "name": "hoi3.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "hoi3.exe",
+          "name": "hoi3game.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -73664,6 +73684,11 @@
       "name": "Hearts of Iron IV",
       "executables": [
         {
+          "name": "hoi4",
+          "os": "linux",
+          "source": "discord-detectable"
+        },
+        {
           "name": "hoi4.exe",
           "os": "win32",
           "source": "discord-detectable"
@@ -73671,11 +73696,6 @@
         {
           "name": "hearts of iron iv/hoi4.exe",
           "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "hoi4",
-          "os": "linux",
           "source": "discord-detectable"
         }
       ]
@@ -74056,12 +74076,12 @@
       "name": "Hell Let Loose",
       "executables": [
         {
-          "name": "win64/hllepicgamesstore-win64-shipping.exe",
+          "name": "win64/hll-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "win64/hll-win64-shipping.exe",
+          "name": "win64/hllepicgamesstore-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -75203,17 +75223,17 @@
       "name": "Heroes & Generals",
       "executables": [
         {
+          "name": "heroes & generals/hng_be.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "heroesandgeneralsdesktop.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "hng.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "heroes & generals/hng_be.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -75356,23 +75376,23 @@
       "name": "Heroes of the Storm",
       "executables": [
         {
-          "name": "heroes of the storm.exe",
+          "name": "heroesofthestorm.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "heroes.app",
-          "os": "darwin",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "heroesofthestorm.exe",
+          "name": "heroes of the storm.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "heroesofthestorm_x64.exe",
           "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "heroes.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -76046,6 +76066,11 @@
     {
       "id": "1445981069836025866",
       "name": "High Velocity",
+      "executables": []
+    },
+    {
+      "id": "1578622428681347112",
+      "name": "High Voltage",
       "executables": []
     },
     {
@@ -76767,13 +76792,13 @@
       "name": "Hollow Knight: Silksong",
       "executables": [
         {
-          "name": "hollow knight silksong/hollow knight silksong.exe",
-          "os": "win32",
+          "name": "hollow knight silksong.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
-          "name": "hollow knight silksong.app",
-          "os": "darwin",
+          "name": "hollow knight silksong/hollow knight silksong.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -77287,12 +77312,12 @@
       "name": "Homeworld: Deserts of Kharak",
       "executables": [
         {
-          "name": "desertsofkharak64.exe",
+          "name": "desertsofkharak32.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "desertsofkharak32.exe",
+          "name": "desertsofkharak64.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -78723,13 +78748,13 @@
       "name": "HuniePop",
       "executables": [
         {
-          "name": "huniepop.exe",
-          "os": "win32",
+          "name": "huniepop.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
-          "name": "huniepop.app",
-          "os": "darwin",
+          "name": "huniepop.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -78912,12 +78937,12 @@
       "name": "Hurtworld",
       "executables": [
         {
-          "name": "hurtworld.exe",
+          "name": "hurtworldclient.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "hurtworldclient.exe",
+          "name": "hurtworld.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -82264,12 +82289,12 @@
       "name": "Injustice 2",
       "executables": [
         {
-          "name": "retail/injustice2.exe",
+          "name": "injustice2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "injustice2.exe",
+          "name": "retail/injustice2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -82575,12 +82600,12 @@
       "name": "Insurgency",
       "executables": [
         {
-          "name": "insurgency_be.exe",
+          "name": "insurgency.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "insurgency.exe",
+          "name": "insurgency_be.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -82596,17 +82621,17 @@
           "source": "discord-detectable"
         },
         {
-          "name": "sandstorm/insurgencyeac.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "sandstorm_beta/insurgencyeac.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "insurgencyclient-win64-shipping.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "sandstorm/insurgencyeac.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -83095,13 +83120,13 @@
       "name": "Invokers: Titan Legacy",
       "executables": [
         {
-          "name": "invokers.app",
-          "os": "darwin",
+          "name": "invokers.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "invokers.exe",
-          "os": "win32",
+          "name": "invokers.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -83121,12 +83146,12 @@
       "name": "inZOI",
       "executables": [
         {
-          "name": "win64/inzoi-win64-shipping.exe",
+          "name": "win64/blueclient-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "win64/blueclient-win64-shipping.exe",
+          "name": "win64/inzoi-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -85740,12 +85765,12 @@
       "name": "Just Survive",
       "executables": [
         {
-          "name": "just survive/h1z1_be.exe",
+          "name": "just survive/h1z1.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "just survive/h1z1.exe",
+          "name": "just survive/h1z1_be.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -85777,12 +85802,12 @@
       "name": "Justice League VR: The Complete Experience",
       "executables": [
         {
-          "name": "justice_league_vr_the_complete_experience-1.0.1-htcvive-release.exe",
+          "name": "justice_league_vr_the_complete_experience-1.0.0-htcvive-release.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "justice_league_vr_the_complete_experience-1.0.0-htcvive-release.exe",
+          "name": "justice_league_vr_the_complete_experience-1.0.1-htcvive-release.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -86834,12 +86859,12 @@
       "name": "Kerbal Space Program",
       "executables": [
         {
-          "name": "ksp.exe",
+          "name": "ksp_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "ksp_x64.exe",
+          "name": "ksp.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -86910,6 +86935,11 @@
     {
       "id": "1522089819897987103",
       "name": "Keyboard Warrior",
+      "executables": []
+    },
+    {
+      "id": "1578622365552877602",
+      "name": "Keyframes",
       "executables": []
     },
     {
@@ -87877,22 +87907,17 @@
       "name": "Kingdom Hearts HD 1.5 + 2.5 ReMIX",
       "executables": [
         {
-          "name": "kingdom hearts -hd 1.5+2.5 remix-/waittitleproject.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "kingdom hearts -hd 1.5+2.5 remix-/kingdom hearts hd 1.5+2.5 remix.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "kingdom hearts -hd 1.5+2.5 remix-/kingdom hearts final mix.exe",
+          "name": "kingdom hearts -hd 1.5+2.5 remix-/kingdom hearts hd 1.5+2.5 launcher.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "kingdom hearts -hd 1.5+2.5 remix-/kingdom hearts hd 1.5+2.5 launcher.exe",
+          "name": "kingdom hearts -hd 1.5+2.5 remix-/kingdom hearts final mix.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -87908,6 +87933,11 @@
         },
         {
           "name": "kingdom hearts -hd 1.5+2.5 remix-/kingdom hearts birth by sleep final mix.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "kingdom hearts -hd 1.5+2.5 remix-/waittitleproject.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -88821,12 +88851,12 @@
       "name": "Knockout City",
       "executables": [
         {
-          "name": "knockoutcity/knockoutcity.exe",
+          "name": "knockout city/knockoutcity.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "knockout city/knockoutcity.exe",
+          "name": "knockoutcity/knockoutcity.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -89220,12 +89250,12 @@
       "name": "Krosmaster Arena",
       "executables": [
         {
-          "name": "krosmaster arena.exe",
+          "name": "krosmaster.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "krosmaster.exe",
+          "name": "krosmaster arena.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -89826,12 +89856,12 @@
       "name": "Landmark",
       "executables": [
         {
-          "name": "landmark64.exe",
+          "name": "landmark/launchpad.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "landmark/launchpad.exe",
+          "name": "landmark64.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -90598,7 +90628,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "league of legends.app",
+          "name": "leagueoflegends.app",
           "os": "darwin",
           "source": "discord-detectable"
         },
@@ -90608,18 +90638,18 @@
           "source": "discord-detectable"
         },
         {
-          "name": "lollauncher.app",
-          "os": "darwin",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "leagueoflegends.app",
+          "name": "league of legends.app",
           "os": "darwin",
           "source": "discord-detectable"
         },
         {
           "name": "league of legends.exe",
           "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "lollauncher.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -91384,12 +91414,12 @@
       "name": "LEGO Marvel's Avengers",
       "executables": [
         {
-          "name": "legomarvelavengers_dx11.exe",
+          "name": "legomarvelavengers.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "legomarvelavengers.exe",
+          "name": "legomarvelavengers_dx11.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -91653,12 +91683,12 @@
       "name": "Let It Die",
       "executables": [
         {
-          "name": "win64/brggame-steam.exe",
+          "name": "brggame-steam.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "brggame-steam.exe",
+          "name": "win64/brggame-steam.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -91876,13 +91906,13 @@
       "name": "Lethal League",
       "executables": [
         {
-          "name": "lethalleague.app",
-          "os": "darwin",
+          "name": "lethalleague.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "lethalleague.exe",
-          "os": "win32",
+          "name": "lethalleague.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -91892,12 +91922,12 @@
       "name": "Lethal League Blaze",
       "executables": [
         {
-          "name": "llblaze/llblaze.exe",
+          "name": "llblaze.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "llblaze.exe",
+          "name": "llblaze/llblaze.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -94176,12 +94206,12 @@
       "name": "Lords of the Fallen",
       "executables": [
         {
-          "name": "lords of the fallen/lotf2.exe",
+          "name": "lordsofthefallen.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "lordsofthefallen.exe",
+          "name": "lords of the fallen/lotf2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -95998,7 +96028,7 @@
       "name": "Mabinogi",
       "executables": [
         {
-          "name": "mabinogi.exe",
+          "name": "mabinogi/client.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -96008,12 +96038,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "nexon/library/mabinogi/appdata/client.exe",
+          "name": "mabinogi.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "mabinogi/client.exe",
+          "name": "nexon/library/mabinogi/appdata/client.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -97662,7 +97692,7 @@
     },
     {
       "id": "1473517543330152642",
-      "name": "MANIFESTO",
+      "name": "MANIFESTO: The Capitalism Roguelike",
       "executables": []
     },
     {
@@ -97746,12 +97776,12 @@
       "name": "MapleStory",
       "executables": [
         {
-          "name": "maplestory.app",
-          "os": "darwin",
+          "name": "maple/maplestory.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "maple/maplestory.exe",
+          "name": "maplestory/maplestory.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -97761,8 +97791,8 @@
           "source": "discord-detectable"
         },
         {
-          "name": "maplestory/maplestory.exe",
-          "os": "win32",
+          "name": "maplestory.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -97783,8 +97813,8 @@
       "name": "MapleStory Classic World",
       "executables": [
         {
-          "name": "mscw/maplestory.exe",
-          "os": "win32",
+          "name": "maplestory classic world.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
@@ -97793,8 +97823,8 @@
           "source": "discord-detectable"
         },
         {
-          "name": "maplestory classic world.app",
-          "os": "darwin",
+          "name": "mscw/maplestory.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -98332,22 +98362,22 @@
       "name": "Marvel Rivals",
       "executables": [
         {
-          "name": "marvelrivals/marvelrivals_launcher.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "win64/marvel-win64-shipping.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "win64/marvel-win64-test.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
+          "name": "marvelrivals/marvelrivals_launcher.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "win64/marvel.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "win64/marvel-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -98358,12 +98388,12 @@
       "name": "MARVEL SNAP",
       "executables": [
         {
-          "name": "marvel snap/snap.exe",
+          "name": "snap.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "snap.exe",
+          "name": "marvel snap/snap.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -98612,12 +98642,12 @@
       "name": "Mass Effect 2",
       "executables": [
         {
-          "name": "masseffect2.exe",
+          "name": "mass effect 2/binaries/me2game.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "mass effect 2/binaries/me2game.exe",
+          "name": "masseffect2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -99047,12 +99077,12 @@
       "name": "Max Payne 3",
       "executables": [
         {
-          "name": "maxpayne3.exe",
+          "name": "max payne 3/maxpayne3.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "max payne 3/maxpayne3.exe",
+          "name": "maxpayne3.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -99469,12 +99499,12 @@
       "name": "MechWarrior Online",
       "executables": [
         {
-          "name": "mwoclient.exe",
+          "name": "mechwarrioronline.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "mechwarrioronline.exe",
+          "name": "mwoclient.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -100343,17 +100373,17 @@
       "name": "Men of War: Assault Squad",
       "executables": [
         {
-          "name": "mow_assault_squad_ed.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "mow_assualt_squad.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "mow_assault_squad.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "mow_assault_squad_ed.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -101242,12 +101272,12 @@
       "name": "Metro Exodus",
       "executables": [
         {
-          "name": "metro exodus enhanced edition/metroexodus.exe",
+          "name": "meenhancededition/metroexodus.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "meenhancededition/metroexodus.exe",
+          "name": "metro exodus enhanced edition/metroexodus.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -102478,17 +102508,7 @@
       "name": "Minecraft",
       "executables": [
         {
-          "name": ">javaw.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "content/minecraft.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "minecraft/runtime/jre-x64/1.8.0_25/bin/javaw.exe",
+          "name": "minecraft.windows.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -102498,7 +102518,17 @@
           "source": "discord-detectable"
         },
         {
-          "name": "minecraft.windows.exe",
+          "name": "minecraft/runtime/jre-x64/1.8.0_25/bin/javaw.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": ">javaw.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "content/minecraft.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -103262,12 +103292,12 @@
       "name": "Mirror's Edge",
       "executables": [
         {
-          "name": "mirrorsedge.exe",
+          "name": "physx/physx_systemsoftware.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "physx/physx_systemsoftware.exe",
+          "name": "mirrorsedge.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -104853,12 +104883,12 @@
       "name": "Monster Hunter: World",
       "executables": [
         {
-          "name": "monsterhunterworld.exe",
+          "name": "monster hunter world/mhw_modmanager.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "monster hunter world/mhw_modmanager.exe",
+          "name": "monsterhunterworld.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -105193,7 +105223,7 @@
     },
     {
       "id": "1282445419770806365",
-      "name": "Monument Valley II",
+      "name": "Monument Valley II: Panoramic Edition",
       "executables": [
         {
           "name": "monument valley 2/monument valley 2.exe",
@@ -105288,12 +105318,12 @@
       "name": "Moonbase Alpha",
       "executables": [
         {
-          "name": "physx/physx_8.10.29_systemsoftware.exe",
+          "name": "moonbasealphagame.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "moonbasealphagame.exe",
+          "name": "physx/physx_8.10.29_systemsoftware.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -106192,12 +106222,7 @@
       "name": "Mount & Blade: Warband",
       "executables": [
         {
-          "name": "mountblade warband/binkplay.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "mountblade warband/mb_warband_old.exe",
+          "name": "mountblade warband/mb_warband.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -106207,12 +106232,17 @@
           "source": "discord-detectable"
         },
         {
-          "name": "mountblade warband/mb_warband.exe",
+          "name": "mountblade warband/mb_warband_old.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "mountblade warband/battlesizer.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "mountblade warband/binkplay.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -106325,6 +106355,11 @@
       "name": "Move or Die",
       "executables": [
         {
+          "name": "move or die/love/linux32/love",
+          "os": "linux",
+          "source": "discord-detectable"
+        },
+        {
           "name": "move or die/love/win/love.exe",
           "os": "win32",
           "source": "discord-detectable"
@@ -106332,11 +106367,6 @@
         {
           "name": "move or die/love/osx32/love.app/contents/macos/love",
           "os": "darwin",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "move or die/love/linux32/love",
-          "os": "linux",
           "source": "discord-detectable"
         }
       ]
@@ -108846,17 +108876,17 @@
       "name": "Naruto Shippuden: Ultimate Ninja Storm 4",
       "executables": [
         {
-          "name": "nsuns4.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "naruto shippuden ultimate ninja storm 4/x360ce_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "naruto shippuden ultimate ninja storm 4/x360ce.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "nsuns4.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -109567,12 +109597,12 @@
       "name": "Need for Speed: Hot Pursuit",
       "executables": [
         {
-          "name": "nfs11.exe",
+          "name": "need for speed hot pursuit/configtool.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "need for speed hot pursuit/configtool.exe",
+          "name": "nfs11.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -109588,12 +109618,12 @@
       "name": "Need for Speed: Most Wanted",
       "executables": [
         {
-          "name": "need for speed - most wanted/speed.exe",
+          "name": "nfs13.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "nfs13.exe",
+          "name": "need for speed - most wanted/speed.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -109817,12 +109847,12 @@
       "name": "Nekome: Nazi Hunter",
       "executables": [
         {
-          "name": "nekomesteamdemo-win64-shipping.exe",
+          "name": "nekomedemo.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "nekomedemo.exe",
+          "name": "nekomesteamdemo-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -110526,12 +110556,12 @@
       "name": "Neverwinter",
       "executables": [
         {
-          "name": "neverwinter.exe",
+          "name": "neverwinter/live/gameclient.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "neverwinter/live/gameclient.exe",
+          "name": "neverwinter.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -110670,22 +110700,22 @@
       "name": "New World: Aeternum",
       "executables": [
         {
-          "name": "newworldlauncher.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "new world/newworldlauncher.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "newworld.exe",
+          "name": "bin64/newworld.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "bin64/newworld.exe",
+          "name": "newworldlauncher.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "newworld.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -110755,12 +110785,12 @@
       "name": "Next Car Game: Wreckfest",
       "executables": [
         {
-          "name": "wreckfest.exe",
+          "name": "wreckfest_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "wreckfest_x64.exe",
+          "name": "wreckfest.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -111111,12 +111141,12 @@
       "name": "NieR:Automata",
       "executables": [
         {
-          "name": "nierautomata/naiom-gui.exe",
+          "name": "nierautomata.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "nierautomata.exe",
+          "name": "nierautomata/naiom-gui.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -111270,12 +111300,12 @@
       "name": "Night Run",
       "executables": [
         {
-          "name": "night run/nightrun.exe",
+          "name": "nightrun3d2gw/nightrun.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "nightrun3d2gw/nightrun.exe",
+          "name": "night run/nightrun.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -115169,6 +115199,11 @@
       ]
     },
     {
+      "id": "1578622501234413710",
+      "name": "One Tank Trip",
+      "executables": []
+    },
+    {
       "id": "1482578332372697088",
       "name": "One Tower Defense",
       "executables": []
@@ -115410,12 +115445,12 @@
       "name": "Onimusha: Way of the Sword",
       "executables": [
         {
-          "name": "onimushawots.exe",
+          "name": "onimushawots_demo.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "onimushawots_demo.exe",
+          "name": "onimushawots.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -117006,13 +117041,13 @@
       "name": "Outlast",
       "executables": [
         {
-          "name": "olgame.exe",
-          "os": "win32",
+          "name": "outlast.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
-          "name": "outlast.app",
-          "os": "darwin",
+          "name": "olgame.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -117046,6 +117081,11 @@
     {
       "id": "1444888683181248593",
       "name": "Outlaws + Handful of Missions: Remaster",
+      "executables": []
+    },
+    {
+      "id": "1578622483085660332",
+      "name": "OUTLIER",
       "executables": []
     },
     {
@@ -117296,12 +117336,12 @@
       "name": "Overcooked! 2",
       "executables": [
         {
-          "name": "overcooked2.exe",
+          "name": "overcooked! 2/overcooked2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "overcooked! 2/overcooked2.exe",
+          "name": "overcooked2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -118142,12 +118182,12 @@
       "name": "Paladins",
       "executables": [
         {
-          "name": "paladinseac.exe",
+          "name": "paladins.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "paladins.exe",
+          "name": "paladinseac.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -119345,7 +119385,32 @@
       "name": "Path of Exile",
       "executables": [
         {
+          "name": "poe/pathofexile.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "流亡黯道/pathofexilesteam.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "path of exile/pathofexilesteam.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "path of exile taiwan/pathofexile.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "path of exile/pathofexile_x64.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "pathofexile/pathofexileegs.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -119358,31 +119423,6 @@
           "name": "path of exile/pathofexile.exe",
           "os": "win32",
           "source": "discord-detectable"
-        },
-        {
-          "name": "poe/pathofexile.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "path of exile/pathofexilesteam.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "pathofexile/pathofexileegs.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "流亡黯道/pathofexilesteam.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "path of exile taiwan/pathofexile.exe",
-          "os": "win32",
-          "source": "discord-detectable"
         }
       ]
     },
@@ -119391,32 +119431,7 @@
       "name": "Path of Exile 2",
       "executables": [
         {
-          "name": "path of exile 2/pathofexile_x64steam.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "path of exile2/pathofexile_kg.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "path of exile 2/pathofexile.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "path of exile 2 taiwan/pathofexilesteam.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "path of exile 2 - poe2_production/pathofexile.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "path of exile 2/pathofexile_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -119426,7 +119441,32 @@
           "source": "discord-detectable"
         },
         {
+          "name": "path of exile 2 - poe2_production/pathofexile.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "path of exile2/pathofexile_kg.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "path of exile 2 taiwan/pathofexile.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "path of exile 2/pathofexile_x64.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "path of exile 2 taiwan/pathofexilesteam.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "path of exile 2/pathofexile_x64steam.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -119940,12 +119980,12 @@
       "name": "PCSX2",
       "executables": [
         {
-          "name": "pcsx2.exe",
+          "name": "pcsx2-r5875.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "pcsx2-r5875.exe",
+          "name": "pcsx2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -120105,12 +120145,12 @@
       "name": "Peggle Extreme",
       "executables": [
         {
-          "name": "peggleextreme/popcapgame1.exe",
+          "name": "peggleextreme.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "peggleextreme.exe",
+          "name": "peggleextreme/popcapgame1.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -120810,12 +120850,12 @@
       "name": "Phantasy Star Online 2",
       "executables": [
         {
-          "name": "pso2_bin/gameguard.des",
+          "name": "pso2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "pso2.exe",
+          "name": "pso2_bin/gameguard.des",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -121566,12 +121606,12 @@
       "name": "Pinball Arcade",
       "executables": [
         {
-          "name": "pinballarcade.exe",
+          "name": "pinaball arcade.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "pinaball arcade.exe",
+          "name": "pinballarcade.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -122800,12 +122840,12 @@
       "name": "PlanetSide 2",
       "executables": [
         {
-          "name": "planetside2_x64.exe",
+          "name": "planetside2_x86.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "planetside2_x86.exe",
+          "name": "planetside2_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -123064,12 +123104,12 @@
       "name": "PLAYNE",
       "executables": [
         {
-          "name": "win64/playne-win64-shipping.exe",
+          "name": "playne-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "playne-win64-shipping.exe",
+          "name": "win64/playne-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -123822,12 +123862,12 @@
       "name": "POLYGON",
       "executables": [
         {
-          "name": "polygon/polygon.exe",
+          "name": "win64/polygon-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "win64/polygon-win64-shipping.exe",
+          "name": "polygon/polygon.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -124205,12 +124245,12 @@
       "name": "Portal",
       "executables": [
         {
-          "name": "hl2p.exe",
+          "name": "portal/hl2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "portal/hl2.exe",
+          "name": "hl2p.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -124380,12 +124420,12 @@
       "name": "Postal 2",
       "executables": [
         {
-          "name": "postal2.exe",
+          "name": "system/paradiselost.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "system/paradiselost.exe",
+          "name": "postal2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -124834,6 +124874,11 @@
       ]
     },
     {
+      "id": "1578622464219549848",
+      "name": "President FC: Football Club Owner",
+      "executables": []
+    },
+    {
       "id": "1513022381738688602",
       "name": "President Simulator",
       "executables": []
@@ -125170,12 +125215,12 @@
       "name": "Prince of Persia",
       "executables": [
         {
-          "name": "prince of persia/launcher/launcher.exe",
+          "name": "princeofpersia_launcher.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "princeofpersia_launcher.exe",
+          "name": "prince of persia/launcher/launcher.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -126991,17 +127036,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "pubglite-win64-shipping.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "win64/pubglite-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "pubglite/pubg lite.exe",
+          "name": "pubglite-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -127014,6 +127054,11 @@
           "name": "pubglite/launcher_updater.exe",
           "os": "win32",
           "source": "discord-detectable"
+        },
+        {
+          "name": "pubglite/pubg lite.exe",
+          "os": "win32",
+          "source": "discord-detectable"
         }
       ]
     },
@@ -127022,17 +127067,17 @@
       "name": "PUBG: BATTLEGROUNDS",
       "executables": [
         {
-          "name": "win64/tslgame_uc.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "tslgame.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "win64/tslgame_be.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "win64/tslgame_uc.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -128053,12 +128098,12 @@
       "name": "Quake Live",
       "executables": [
         {
-          "name": "quakelive.exe",
+          "name": "quakelive_steam.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "quakelive_steam.exe",
+          "name": "quakelive.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -128345,12 +128390,12 @@
       "name": "Quiplash",
       "executables": [
         {
-          "name": "quiplash/quiplash.exe",
+          "name": "quiplash.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "quiplash.exe",
+          "name": "quiplash/quiplash.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -129066,12 +129111,12 @@
       "name": "Ragnarok Online",
       "executables": [
         {
-          "name": "ragexe.exe",
+          "name": "clragexe.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "clragexe.exe",
+          "name": "ragexe.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -129134,13 +129179,13 @@
           "source": "discord-detectable"
         },
         {
-          "name": "raid.app",
-          "os": "darwin",
+          "name": "raid.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "raid.exe",
-          "os": "win32",
+          "name": "raid.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -129429,7 +129474,12 @@
       "name": "Rainbow Six Siege",
       "executables": [
         {
-          "name": "tom clancy's rainbow six siege/rainbowsix_vulkan.exe",
+          "name": "tom clancy's rainbow six siege/rainbowsix.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "rainbowsix_be.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -129444,12 +129494,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "tom clancy's rainbow six siege/rainbowsix.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "rainbowsix_be.exe",
+          "name": "tom clancy's rainbow six siege/rainbowsix_vulkan.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -130027,6 +130072,11 @@
       ]
     },
     {
+      "id": "1578622529348575404",
+      "name": "Rayman Origins Enhanced Edition",
+      "executables": []
+    },
+    {
       "id": "1124357805546156132",
       "name": "Rayman Raving Rabbids",
       "executables": [
@@ -130089,12 +130139,12 @@
       "name": "Re-Volt",
       "executables": [
         {
-          "name": "revolt.exe",
+          "name": "rvgl.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "rvgl.exe",
+          "name": "revolt.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -130359,7 +130409,7 @@
       "name": "Realm Royale Reforged",
       "executables": [
         {
-          "name": "realm royale/realmbootstrapper.exe",
+          "name": "realm royale/binaries/win64/realm.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -130369,7 +130419,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "realm royale/binaries/win64/realm.exe",
+          "name": "realm royale/realmbootstrapper.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -130518,12 +130568,12 @@
       "name": "Rebel Galaxy",
       "executables": [
         {
-          "name": "rebelgalaxysteam.exe",
+          "name": "rebelgalaxygog.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "rebelgalaxygog.exe",
+          "name": "rebelgalaxysteam.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -130588,12 +130638,12 @@
       "name": "Rec Room",
       "executables": [
         {
-          "name": "recroom.exe",
+          "name": "recroom_release.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "recroom_release.exe",
+          "name": "recroom.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -131857,12 +131907,12 @@
       "name": "Resident Evil 2",
       "executables": [
         {
-          "name": "resident evil 2  biohazard re2/re2.exe",
+          "name": "biohazard re2 z/re2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "biohazard re2 z/re2.exe",
+          "name": "resident evil 2  biohazard re2/re2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -132516,12 +132566,12 @@
       "name": "Return to Castle Wolfenstein",
       "executables": [
         {
-          "name": "wolfsp.exe",
+          "name": "wolfmp.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "wolfmp.exe",
+          "name": "wolfsp.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -133297,12 +133347,12 @@
       "name": "RimWorld",
       "executables": [
         {
-          "name": "rimworldwin.exe",
+          "name": "rimworld914win.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "rimworld914win.exe",
+          "name": "rimworldwin.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -133415,12 +133465,7 @@
       "name": "Rise of Agon",
       "executables": [
         {
-          "name": "darkfall roa/data/darkfall.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "darkfallroa/darkfall_roa.exe",
+          "name": "darkfall_roa.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -133435,12 +133480,17 @@
           "source": "discord-detectable"
         },
         {
+          "name": "darkfall roa/data/darkfall.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "darkfall.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "darkfall_roa.exe",
+          "name": "darkfallroa/darkfall_roa.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -133717,12 +133767,12 @@
       "name": "Risk of Rain 2",
       "executables": [
         {
-          "name": "risk of rain 2/risk of rain 2.exe",
+          "name": "risk of rain 2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "risk of rain 2.exe",
+          "name": "risk of rain 2/risk of rain 2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -134220,11 +134270,6 @@
       "name": "ROBLOX",
       "executables": [
         {
-          "name": "robloxplayerbeta.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "roblox.app",
           "os": "darwin",
           "source": "discord-detectable"
@@ -134233,12 +134278,22 @@
           "name": "roblox.exe",
           "os": "win32",
           "source": "discord-detectable"
+        },
+        {
+          "name": "robloxplayerbeta.exe",
+          "os": "win32",
+          "source": "discord-detectable"
         }
       ]
     },
     {
       "id": "1442715249823453184",
       "name": "Robo Ret",
+      "executables": []
+    },
+    {
+      "id": "1442721500196241579",
+      "name": "ROBOBASH",
       "executables": []
     },
     {
@@ -134724,12 +134779,12 @@
       "name": "Rocksmith 2014 Edition: Remastered",
       "executables": [
         {
-          "name": "rocksmith2014/rocksmith2014.exe",
+          "name": "rocksmith2014.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "rocksmith2014.exe",
+          "name": "rocksmith2014/rocksmith2014.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -136451,13 +136506,13 @@
       "name": "RuneLite",
       "executables": [
         {
-          "name": "runelite.app",
-          "os": "darwin",
+          "name": "runelite/runelite.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "runelite/runelite.exe",
-          "os": "win32",
+          "name": "runelite.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -136483,12 +136538,22 @@
       "name": "RuneScape",
       "executables": [
         {
-          "name": "swiftkit-rs.exe",
+          "name": "osbuddy64.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "jagexcache/jagexlauncher/bin/jagexlauncher.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "runescape.app",
+          "os": "darwin",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "swiftkit-rs.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -136501,16 +136566,6 @@
           "name": "runescape.exe",
           "os": "win32",
           "source": "discord-detectable"
-        },
-        {
-          "name": "runescape.app",
-          "os": "darwin",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "osbuddy64.exe",
-          "os": "win32",
-          "source": "discord-detectable"
         }
       ]
     },
@@ -136519,12 +136574,12 @@
       "name": "RuneScape: Dragonwilds",
       "executables": [
         {
-          "name": "rsdragonwilds/epiconlineservicesinstaller.exe",
+          "name": "win64/rsdragonwilds-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "win64/rsdragonwilds-win64-shipping.exe",
+          "name": "rsdragonwilds/epiconlineservicesinstaller.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -136737,7 +136792,7 @@
       "name": "Rust",
       "executables": [
         {
-          "name": "rustclient.exe",
+          "name": "rust/rustclient.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -136747,7 +136802,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "rust/rustclient.exe",
+          "name": "rustclient.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -136993,12 +137048,12 @@
       "name": "S.K.I.L.L.: Special Force 2",
       "executables": [
         {
-          "name": "skill/dfufg.exe",
+          "name": "skill/dfubg.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "skill/dfubg.exe",
+          "name": "skill/dfufg.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -137066,12 +137121,12 @@
       "name": "S.T.A.L.K.E.R.: Call of Pripyat",
       "executables": [
         {
-          "name": "stalker call of pripyat/stalker-cop.exe",
+          "name": "stalker call of pripyat/bin/xrengine.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "stalker call of pripyat/bin/xrengine.exe",
+          "name": "stalker call of pripyat/stalker-cop.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -137093,12 +137148,12 @@
       "name": "S.T.A.L.K.E.R.: Clear Sky",
       "executables": [
         {
-          "name": "stalker clear sky/xrengine.exe",
+          "name": "stalker clear sky/bin/xrengine.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "stalker clear sky/bin/xrengine.exe",
+          "name": "stalker clear sky/xrengine.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -137200,12 +137255,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "epic games/sable/sable.exe",
+          "name": "sable/content/sable.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "sable/content/sable.exe",
+          "name": "epic games/sable/sable.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -137576,12 +137631,12 @@
       "name": "Saints Row: The Third",
       "executables": [
         {
-          "name": "saintsrowthethird_dx11.exe",
+          "name": "saintsrowthethird.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "saintsrowthethird.exe",
+          "name": "saintsrowthethird_dx11.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -138441,12 +138496,7 @@
       "name": "Satisfactory",
       "executables": [
         {
-          "name": "factorygame-win64-shipping.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "win64/factorygame-win64-shipping.exe",
+          "name": "factorygameegs-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -138456,7 +138506,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "factorygameegs-win64-shipping.exe",
+          "name": "win64/factorygame-win64-shipping.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "factorygame-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -138910,12 +138965,12 @@
       "name": "Schedule I",
       "executables": [
         {
-          "name": "schedule i demo/schedule i free sample.exe",
+          "name": "schedule i/schedule i.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "schedule i/schedule i.exe",
+          "name": "schedule i demo/schedule i free sample.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -139652,12 +139707,12 @@
       "name": "Scribble It!",
       "executables": [
         {
-          "name": "win64/scribbleit-win64-shipping.exe",
+          "name": "scribble it!/scribbleit.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "scribble it!/scribbleit.exe",
+          "name": "win64/scribbleit-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -139865,22 +139920,22 @@
       "name": "Sea of Thieves",
       "executables": [
         {
-          "name": "content/seaofthieves.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "win64/sotgame.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "sotgame.exe",
+          "name": "wingdk/sotgame.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "wingdk/sotgame.exe",
+          "name": "content/seaofthieves.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "sotgame.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -140175,12 +140230,12 @@
       "name": "Secret World Legends",
       "executables": [
         {
-          "name": "secretworldlegends.exe",
+          "name": "secretworldlegendsdx11.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "secretworldlegendsdx11.exe",
+          "name": "secretworldlegends.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -140444,12 +140499,12 @@
       "name": "Sekiro: Shadows Die Twice",
       "executables": [
         {
-          "name": "sekiro/sekiro.exe",
+          "name": "sekiro.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "sekiro.exe",
+          "name": "sekiro/sekiro.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -141341,12 +141396,12 @@
       "name": "Shadow Complex Remastered",
       "executables": [
         {
-          "name": "shadowcomplex-win32.exe",
+          "name": "shadowcomplex-win32-egl.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "shadowcomplex-win32-egl.exe",
+          "name": "shadowcomplex-win32.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -143201,13 +143256,13 @@
       "name": "Shovel Knight",
       "executables": [
         {
-          "name": "shovelknight.app",
-          "os": "darwin",
+          "name": "shovelknight.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "shovelknight.exe",
-          "os": "win32",
+          "name": "shovelknight.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -143531,12 +143586,12 @@
       "name": "Sid Meier's Civilization: Beyond Earth",
       "executables": [
         {
-          "name": "civilizationbe_mantle.exe",
+          "name": "civilizationbe_dx11.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "civilizationbe_dx11.exe",
+          "name": "civilizationbe_mantle.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -144323,13 +144378,13 @@
       "name": "SinaRun",
       "executables": [
         {
-          "name": "sinarun.exe",
-          "os": "win32",
+          "name": "sinarun.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
-          "name": "sinarun.app",
-          "os": "darwin",
+          "name": "sinarun.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -145059,12 +145114,12 @@
       "name": "Skull and Bones",
       "executables": [
         {
-          "name": "skull and bones/skullandbones.exe",
+          "name": "skull and bones (open beta)/skullandbones.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "skull and bones (open beta)/skullandbones.exe",
+          "name": "skull and bones/skullandbones.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -145836,12 +145891,12 @@
       "name": "Slime CCG",
       "executables": [
         {
-          "name": "slime ccg.exe",
+          "name": "los-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "los-win64-shipping.exe",
+          "name": "slime ccg.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -146316,12 +146371,12 @@
       "name": "SMITE",
       "executables": [
         {
-          "name": "smiteeac.exe",
+          "name": "smite.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "smite.exe",
+          "name": "smiteeac.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -146332,12 +146387,12 @@
       "name": "SMITE 2",
       "executables": [
         {
-          "name": "win64/hemingway-win64-shipping.exe",
+          "name": "windows/hemingway.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "windows/hemingway.exe",
+          "name": "win64/hemingway-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -146617,17 +146672,17 @@
       "name": "Sniper Elite 4",
       "executables": [
         {
-          "name": "sniperelite4_dx11.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "sniperelite4.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "bin/sniperelite4_dx11.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "sniperelite4_dx11.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -149421,12 +149476,12 @@
       "name": "Spectre Divide",
       "executables": [
         {
-          "name": "win64/spectreclient_be.exe",
+          "name": "win64/spectreclient-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "win64/spectreclient-win64-shipping.exe",
+          "name": "win64/spectreclient_be.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -149644,32 +149699,12 @@
       "name": "Spellcraft",
       "executables": [
         {
-          "name": "v0/spellcraft.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "spellcraft-gamelab/game/run/tap.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "spellcraft dev (staging)/spellcraft.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "spellcraft-staging/game/run/tap.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "spellcraft-staging.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "spellcraft-live/game/run/tap.exe",
+          "name": "spellcraft dev (staging)/spellcraft.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -149685,6 +149720,26 @@
         },
         {
           "name": "spellcraft-gamelab.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "v0/spellcraft.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "spellcraft-staging.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "spellcraft-gamelab/game/run/tap.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "spellcraft-live/game/run/tap.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -150391,12 +150446,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "win64/portalwars2client-win64-shipping.exe",
+          "name": "splitgate 2 playtest/launcher.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "splitgate 2 playtest/launcher.exe",
+          "name": "win64/portalwars2client-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -150786,12 +150841,12 @@
       "name": "Squad - Public Testing",
       "executables": [
         {
-          "name": "squad - public testing/squad_launcher.exe",
+          "name": "squad - public testing/squadgame/binaries/win64/squadgame.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "squad - public testing/squadgame/binaries/win64/squadgame.exe",
+          "name": "squad - public testing/squad_launcher.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -150802,12 +150857,12 @@
       "name": "Squad 44",
       "executables": [
         {
-          "name": "postscriptum.exe",
+          "name": "win64/postscriptum.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "win64/postscriptum.exe",
+          "name": "postscriptum.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -151022,12 +151077,12 @@
       "name": "STALZONE",
       "executables": [
         {
-          "name": "bin/stalcraftw.exe",
+          "name": "bin/stalzonew.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "bin/stalzonew.exe",
+          "name": "bin/stalcraftw.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -151294,7 +151349,7 @@
       "name": "Star Trek Online",
       "executables": [
         {
-          "name": "star trek online/live/x64/gameclient.exe",
+          "name": "star trek online/live/gameclient.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -151309,7 +151364,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "star trek online/live/gameclient.exe",
+          "name": "star trek online/live/x64/gameclient.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -151598,7 +151653,22 @@
       "name": "Star Wars: Galactic Battlegrounds Saga",
       "executables": [
         {
+          "name": "battlegrounds.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "swgbwide_x1.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "swgbg.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "battlegrounds_x1.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -151609,21 +151679,6 @@
         },
         {
           "name": "battlegrounds_x2.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "battlegrounds_x1.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "battlegrounds.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "swgbwide_x1.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -151660,17 +151715,17 @@
       "name": "Star Wars: Jedi Knight - Dark Forces II",
       "executables": [
         {
+          "name": "jedi.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "jk.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "jediknight.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "jedi.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -151681,12 +151736,7 @@
       "name": "Star Wars: Jedi Knight - Jedi Academy",
       "executables": [
         {
-          "name": "jasp.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "jediacademy.exe",
+          "name": "jamp.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -151696,7 +151746,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "jamp.exe",
+          "name": "jediacademy.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "jasp.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -151718,17 +151773,17 @@
       "name": "Star Wars: Jedi Knight II - Jedi Outcast",
       "executables": [
         {
-          "name": "jk2mvmp_x64.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "jk2sp.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "jk2mvmp_x86.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "jk2mvmp_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -152019,11 +152074,6 @@
       "name": "Starbound",
       "executables": [
         {
-          "name": "starbound.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "starbound_opengl.exe",
           "os": "win32",
           "source": "discord-detectable"
@@ -152031,6 +152081,11 @@
         {
           "name": "starbound.app",
           "os": "darwin",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "starbound.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -152078,6 +152133,11 @@
       "name": "StarCraft II: Battle Chest",
       "executables": [
         {
+          "name": "sc2.app",
+          "os": "darwin",
+          "source": "discord-detectable"
+        },
+        {
           "name": "sc2_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
@@ -152085,11 +152145,6 @@
         {
           "name": "starcraft ii.exe",
           "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "sc2.app",
-          "os": "darwin",
           "source": "discord-detectable"
         },
         {
@@ -153657,7 +153712,7 @@
       "name": "Storm Lancers",
       "executables": [
         {
-          "name": "stormlancersdemosteam-win64-shipping.exe",
+          "name": "stormlancersdemo.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -153667,7 +153722,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "stormlancersdemo.exe",
+          "name": "stormlancersdemosteam-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -153732,12 +153787,12 @@
       "name": "Stormworks: Build and Rescue",
       "executables": [
         {
-          "name": "stormworks/stormworks64.exe",
+          "name": "stormworks/stormworks.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "stormworks/stormworks.exe",
+          "name": "stormworks/stormworks64.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -154192,12 +154247,12 @@
       "name": "Street Fighter V",
       "executables": [
         {
-          "name": "streetfighterv.exe",
+          "name": "streetfightervbeta-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "streetfightervbeta-win64-shipping.exe",
+          "name": "streetfighterv.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -155021,12 +155076,12 @@
       "name": "Subnautica: Below Zero",
       "executables": [
         {
-          "name": "subnauticazero.exe",
+          "name": "subnauticazero/subnauticazero.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "subnauticazero/subnauticazero.exe",
+          "name": "subnauticazero.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -157073,12 +157128,12 @@
       "name": "SUPERHOT",
       "executables": [
         {
-          "name": "superhot.exe",
+          "name": "superhot/sh.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "superhot/sh.exe",
+          "name": "superhot.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -157322,6 +157377,21 @@
       "name": "SUPERVIVE",
       "executables": [
         {
+          "name": "loki-win64-shipping.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "supervive-win64-shipping.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "loki.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "loki/loki.exe",
           "os": "win32",
           "source": "discord-detectable"
@@ -157332,27 +157402,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "supervive-win64-shipping.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "loki-win64-shipping.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "loki.exe",
+          "name": "win64/loki.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "win64/supervive-win64-shipping.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "win64/loki.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -157379,12 +157434,12 @@
       "name": "Supraball",
       "executables": [
         {
-          "name": "supraball/binaries/win64/udk.exe",
+          "name": "supraball/binaries/win32/udk.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "supraball/binaries/win32/udk.exe",
+          "name": "supraball/binaries/win64/udk.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -157515,12 +157570,12 @@
       "name": "Surgeon Simulator 2013",
       "executables": [
         {
-          "name": "surgeon simulator/ss2013.exe",
+          "name": "surgeon simulator 2013/ss2013.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "surgeon simulator 2013/ss2013.exe",
+          "name": "surgeon simulator/ss2013.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -158592,12 +158647,12 @@
       "name": "Swords of Gurrah",
       "executables": [
         {
-          "name": "gurrah.exe",
+          "name": "gurrah-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "gurrah-win64-shipping.exe",
+          "name": "gurrah.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -158906,7 +158961,7 @@
       "name": "System Shock 2",
       "executables": [
         {
-          "name": "system shock2.exe",
+          "name": "ss2/ss2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -158916,7 +158971,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "ss2/ss2.exe",
+          "name": "system shock2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -159628,12 +159683,12 @@
       "name": "Tales from the Borderlands",
       "executables": [
         {
-          "name": "b24f49f9-d7fe-40b6-8f4d-65b0c6bf6a6b/borderlands.exe",
+          "name": "tales from the borderlands/borderlands.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "tales from the borderlands/borderlands.exe",
+          "name": "b24f49f9-d7fe-40b6-8f4d-65b0c6bf6a6b/borderlands.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -159771,7 +159826,7 @@
       "name": "Tales of Monkey Island",
       "executables": [
         {
-          "name": "monkeyisland104.exe",
+          "name": "monkeyisland102.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -159781,17 +159836,17 @@
           "source": "discord-detectable"
         },
         {
-          "name": "monkeyisland103.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "monkeyisland102.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "monkeyisland105.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "monkeyisland104.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "monkeyisland103.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -160155,12 +160210,7 @@
       "name": "Tanki Online",
       "executables": [
         {
-          "name": "tanki online/tanki online.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "tanki online/tankionline.exe",
+          "name": "tanki online5/tanki online.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -160170,17 +160220,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "common/tanki online.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "tanki online5/tanki online.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "tanki online.exe",
+          "name": "backup/tanki online.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -160190,12 +160230,27 @@
           "source": "discord-detectable"
         },
         {
+          "name": "common/tanki online.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "tanki online/tanki online.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "tanki online5/tanki onlinet.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "backup/tanki online.exe",
+          "name": "tanki online/tankionline.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "tanki online.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -160839,12 +160894,12 @@
       "name": "Team Fortress 2",
       "executables": [
         {
-          "name": "hl2tf.exe",
+          "name": ">hl2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": ">hl2.exe",
+          "name": "hl2tf.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -161117,13 +161172,13 @@
       "name": "Teeworlds",
       "executables": [
         {
-          "name": "teeworlds.app",
-          "os": "darwin",
+          "name": "teeworlds.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "teeworlds.exe",
-          "os": "win32",
+          "name": "teeworlds.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -161650,13 +161705,13 @@
       "name": "Terraria",
       "executables": [
         {
-          "name": "terraria.app",
-          "os": "darwin",
+          "name": "terraria.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "terraria.exe",
-          "os": "win32",
+          "name": "terraria.bin.x86",
+          "os": "linux",
           "source": "discord-detectable"
         },
         {
@@ -161665,8 +161720,8 @@
           "source": "discord-detectable"
         },
         {
-          "name": "terraria.bin.x86",
-          "os": "linux",
+          "name": "terraria.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -162734,12 +162789,12 @@
       "name": "The Binding of Isaac",
       "executables": [
         {
-          "name": "binding_of_isaac.exe",
+          "name": "isaac.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "isaac.exe",
+          "name": "binding_of_isaac.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -162770,17 +162825,17 @@
           "source": "discord-detectable"
         },
         {
-          "name": "isaacitempooleditor/itempooleditor.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "isaacanimationeditor/isaacanimationeditor.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "isaac-ng.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "isaacitempooleditor/itempooleditor.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -163706,12 +163761,12 @@
       "name": "The Crew 2",
       "executables": [
         {
-          "name": "the crew 2/thecrew2.exe",
+          "name": "thecrew2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "thecrew2.exe",
+          "name": "the crew 2/thecrew2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -164361,17 +164416,17 @@
           "source": "discord-detectable"
         },
         {
+          "name": "morrowind/moinstaller.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "morrowind/morrowind code patch.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "mlox/mlox.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "morrowind/moinstaller.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -164392,7 +164447,7 @@
       "name": "The Elder Scrolls IV: Oblivion",
       "executables": [
         {
-          "name": "oblivion.exe",
+          "name": "oblivion/oblivion.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -164402,7 +164457,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "oblivion/oblivion.exe",
+          "name": "oblivion.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -164439,17 +164494,17 @@
           "source": "discord-detectable"
         },
         {
+          "name": "bethesda.net_launcher.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "game/client/eso.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "launcher/bethesda.net_launcher.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "bethesda.net_launcher.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -164459,6 +164514,11 @@
       "id": "359507724196773888",
       "name": "The Elder Scrolls V: Skyrim",
       "executables": [
+        {
+          "name": "skyrim special edition/skyrimselauncher.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
         {
           "name": "tesv.exe",
           "os": "win32",
@@ -164471,11 +164531,6 @@
         },
         {
           "name": "skyrimlauncher.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "skyrim special edition/skyrimselauncher.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -164625,12 +164680,12 @@
       "name": "The Escapists",
       "executables": [
         {
-          "name": "theescapists.exe",
+          "name": "the escapists/theescapists_eur.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "the escapists/theescapists_eur.exe",
+          "name": "theescapists.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -164885,17 +164940,17 @@
       "name": "THE FINALS",
       "executables": [
         {
-          "name": "wingdk/discovery-e.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "wingdk/discovery-d.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "win64/discovery.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "wingdk/discovery-e.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -165027,12 +165082,12 @@
       "name": "The Forest",
       "executables": [
         {
-          "name": "the forest/theforestvr.exe",
+          "name": "theforest.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "theforest.exe",
+          "name": "the forest/theforestvr.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -165477,12 +165532,12 @@
       "name": "The Guild: Gold Edition",
       "executables": [
         {
-          "name": "europa1400gold.exe",
+          "name": "europa1400gold_tl.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "europa1400gold_tl.exe",
+          "name": "europa1400gold.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -165977,12 +166032,12 @@
       "name": "The Isle",
       "executables": [
         {
-          "name": "win64/theisle-win64-shipping.exe",
+          "name": "win64/theisleclient-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "win64/theisleclient-win64-shipping.exe",
+          "name": "win64/theisle-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -166562,12 +166617,12 @@
       "name": "The Lab",
       "executables": [
         {
-          "name": "win64/secretshop.exe",
+          "name": "thelab.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "thelab.exe",
+          "name": "win64/secretshop.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -167168,7 +167223,7 @@
     },
     {
       "id": "1301229204310065254",
-      "name": "The Legend of Heroes: Trails Through Daybreak",
+      "name": "The Legend of Heroes: Trails through Daybreak",
       "executables": [
         {
           "name": "the legend of heroes trails through daybreak/kuro.exe",
@@ -169192,7 +169247,7 @@
       "name": "The Secret World",
       "executables": [
         {
-          "name": "thesecretworlddx11.exe",
+          "name": "secretworldlegendsdx11.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -169207,7 +169262,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "secretworldlegendsdx11.exe",
+          "name": "thesecretworlddx11.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -169521,12 +169576,12 @@
       "name": "The Sims 3",
       "executables": [
         {
-          "name": "ts3w.exe",
+          "name": "ts3.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "ts3.exe",
+          "name": "ts3w.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -169542,13 +169597,8 @@
       "name": "The Sims 4",
       "executables": [
         {
-          "name": "ts4.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "ts4_x64.exe",
-          "os": "win32",
+          "name": "the sims 4.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
@@ -169557,8 +169607,13 @@
           "source": "discord-detectable"
         },
         {
-          "name": "the sims 4.app",
-          "os": "darwin",
+          "name": "ts4.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "ts4_x64.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -170903,12 +170958,12 @@
       "name": "The Witcher 2: Assassins of Kings - Enhanced Edition",
       "executables": [
         {
-          "name": "bin/configurator.exe",
+          "name": "witcher2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "witcher2.exe",
+          "name": "bin/configurator.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -172183,7 +172238,7 @@
     },
     {
       "id": "1578260723543580672",
-      "name": "Tidy Up The Christmas Shop",
+      "name": "Tidy Up the Christmas Shop",
       "executables": []
     },
     {
@@ -173067,17 +173122,17 @@
           "source": "discord-detectable"
         },
         {
-          "name": "tmodloader/tmodloader.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "tmodloader/tmodloader64bit.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "launchutils/busybox64.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "tmodloader/tmodloader.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -173448,22 +173503,22 @@
       "name": "Tom Clancy's Ghost Recon: Breakpoint",
       "executables": [
         {
-          "name": "grb.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "grb_upp.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "grb_vulkan.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "ghost recon breakpoint/grb.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "grb.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "grb_upp.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -173474,12 +173529,12 @@
       "name": "Tom Clancy's Ghost Recon: Future Soldier",
       "executables": [
         {
-          "name": "future soldier.exe",
+          "name": "future soldier dx11.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "future soldier dx11.exe",
+          "name": "future soldier.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -173631,12 +173686,12 @@
       "name": "Tom Clancy's The Division",
       "executables": [
         {
-          "name": "the division.exe",
+          "name": "thedivision.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "thedivision.exe",
+          "name": "the division.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -174547,12 +174602,12 @@
       "name": "Total War: Shogun 2",
       "executables": [
         {
-          "name": "total war shogun 2/modmanager.exe",
+          "name": "shogun2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "shogun2.exe",
+          "name": "total war shogun 2/modmanager.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -174746,12 +174801,12 @@
       "name": "Touhou 14.5: Urban Legend in Limbo",
       "executables": [
         {
-          "name": "th145.exe",
+          "name": "th145e.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "th145e.exe",
+          "name": "th145.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -174805,12 +174860,12 @@
       "name": "Touhou Bunkachou: Shoot the Bullet",
       "executables": [
         {
-          "name": "th095.exe",
+          "name": "th095e.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "th095e.exe",
+          "name": "th095.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -174868,12 +174923,12 @@
       "name": "Touhou Eiyashou: Imperishable Night",
       "executables": [
         {
-          "name": "th08.exe",
+          "name": "th08e.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "th08e.exe",
+          "name": "th08.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -174895,12 +174950,12 @@
       "name": "Touhou Fuujinroku: Mountain of Faith",
       "executables": [
         {
-          "name": "th10e.exe",
+          "name": "th10.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "th10.exe",
+          "name": "th10e.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -174956,12 +175011,12 @@
       "name": "Touhou Hisouten: Scarlet Weather Rhapsody",
       "executables": [
         {
-          "name": "th105.exe",
+          "name": "th105e.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "th105e.exe",
+          "name": "th105.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -174972,12 +175027,12 @@
       "name": "Touhou Hisoutensoku: Choudokyuu Ginyoru no Nazo wo Oe",
       "executables": [
         {
-          "name": "th123.exe",
+          "name": "th123e.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "th123e.exe",
+          "name": "th123.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -175015,12 +175070,12 @@
       "name": "Touhou Kaeizuka: Phantasmagoria of Flower View",
       "executables": [
         {
-          "name": "th09.exe",
+          "name": "th09e.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "th09e.exe",
+          "name": "th09.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -175063,12 +175118,12 @@
       "name": "Touhou Kishinjou: Double Dealing Character",
       "executables": [
         {
-          "name": "th14e.exe",
+          "name": "th14.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "th14.exe",
+          "name": "th14e.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -175213,12 +175268,12 @@
       "name": "Touhou Youyoumu: Perfect Cherry Blossom",
       "executables": [
         {
-          "name": "th07.exe",
+          "name": "th07e.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "th07e.exe",
+          "name": "th07.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -175375,12 +175430,12 @@
       "name": "Tower Keepers",
       "executables": [
         {
-          "name": "tower keepers.exe",
+          "name": "tower keepers/tower keepers.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "tower keepers/tower keepers.exe",
+          "name": "tower keepers.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -176280,12 +176335,12 @@
       "name": "Train Simulator Classic",
       "executables": [
         {
-          "name": "railworks.exe",
+          "name": "railworks/utilities.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "railworks/utilities.exe",
+          "name": "railworks.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -176993,12 +177048,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "release/client_tos_x64.exe",
+          "name": "patch/updater_downloader.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "patch/updater_downloader.exe",
+          "name": "release/client_tos_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -177432,13 +177487,13 @@
       "name": "Trine 2: Complete Story",
       "executables": [
         {
-          "name": "trine2.app",
-          "os": "darwin",
+          "name": "trine2_32bit.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "trine2_32bit.exe",
-          "os": "win32",
+          "name": "trine2.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -177491,13 +177546,8 @@
       "name": "Trine Enchanted Edition",
       "executables": [
         {
-          "name": "trine.exe",
+          "name": "trine/wmfdist11-windowsxp-x86-enu.exe",
           "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "trine.app",
-          "os": "darwin",
           "source": "discord-detectable"
         },
         {
@@ -177506,8 +177556,13 @@
           "source": "discord-detectable"
         },
         {
-          "name": "trine/wmfdist11-windowsxp-x86-enu.exe",
+          "name": "trine.exe",
           "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "trine.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -180091,13 +180146,13 @@
       "name": "UNDERTALE",
       "executables": [
         {
-          "name": "undertale.app",
-          "os": "darwin",
+          "name": "undertale.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "undertale.exe",
-          "os": "win32",
+          "name": "undertale.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -180213,6 +180268,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1578622504438866102",
+      "name": "Unfit",
+      "executables": []
     },
     {
       "id": "1519553247357173880",
@@ -181338,13 +181398,13 @@
       "name": "UV Slayer Playground",
       "executables": [
         {
-          "name": "slayer-playground.exe",
-          "os": "win32",
+          "name": "slayer-playground.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
-          "name": "slayer-playground.app",
-          "os": "darwin",
+          "name": "slayer-playground.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -181825,12 +181885,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "vampire survivors/vampiresurvivors.exe",
+          "name": "content/vampiresurvivors.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "content/vampiresurvivors.exe",
+          "name": "vampire survivors/vampiresurvivors.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -182385,12 +182445,12 @@
       "name": "Verdun",
       "executables": [
         {
-          "name": "verdun.exe",
+          "name": "1914-1918 series.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "1914-1918 series.exe",
+          "name": "verdun.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -183767,12 +183827,12 @@
       "name": "VR Secretary: Ailey Edition",
       "executables": [
         {
-          "name": "vr secretary/vrsecretary.exe",
+          "name": "win64/vrsecretary-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "win64/vrsecretary-win64-shipping.exe",
+          "name": "vr secretary/vrsecretary.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -183794,12 +183854,12 @@
       "name": "VRChat",
       "executables": [
         {
-          "name": "vrchat/start_protected_game.exe",
+          "name": "vrchat/vrchat.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "vrchat/vrchat.exe",
+          "name": "vrchat/start_protected_game.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -184555,7 +184615,7 @@
       "name": "Warcraft III: Reign of Chaos",
       "executables": [
         {
-          "name": "war3.exe",
+          "name": "wc3.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -184565,7 +184625,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "wc3.exe",
+          "name": "warcraft iii.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -184575,7 +184635,7 @@
           "source": "discord-detectable"
         },
         {
-          "name": "warcraft iii.exe",
+          "name": "war3.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -184616,12 +184676,12 @@
       "name": "Warface",
       "executables": [
         {
-          "name": "bin64release/game.exe",
+          "name": "gamecenter/bin32release/game.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "gamecenter/bin32release/game.exe",
+          "name": "bin64release/game.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -184669,12 +184729,12 @@
       "name": "Warframe",
       "executables": [
         {
-          "name": "warframe.x64.exe",
+          "name": "warframe.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "warframe.exe",
+          "name": "warframe.x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -184829,12 +184889,12 @@
       "name": "Warhammer 40,000: Dawn of War - Dark Crusade",
       "executables": [
         {
-          "name": "dawn of war dark crusade/darkcrusade.exe",
+          "name": "dawn of war dark crusade/graphicsconfig.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "dawn of war dark crusade/graphicsconfig.exe",
+          "name": "dawn of war dark crusade/darkcrusade.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -184856,12 +184916,12 @@
       "name": "Warhammer 40,000: Dawn of War - Game of the Year Edition",
       "executables": [
         {
-          "name": "dawn of war gold/graphicsconfig.exe",
+          "name": "dawn of war gold/w40k.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "dawn of war gold/w40k.exe",
+          "name": "dawn of war gold/graphicsconfig.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -184871,6 +184931,26 @@
       "id": "448448339386695690",
       "name": "Warhammer 40,000: Dawn of War - Soulstorm",
       "executables": [
+        {
+          "name": "dawn of war soulstorm/dow mod manager v2.1.9.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "soulstorm.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "dawn of war soulstorm/dow mod manager v1.4.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "unification_bugfix/unification_configurator_1.0.0.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
         {
           "name": "dawn of war soulstorm/dow mod manager v2.1.3.exe",
           "os": "win32",
@@ -184882,17 +184962,17 @@
           "source": "discord-detectable"
         },
         {
+          "name": "dawn of war soulstorm/dow mod manager v2.3.1.0.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "unification_bugfix/unification configurator 1.0.2.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "dawn of war soulstorm/dow mod manager v1.52.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "dawn of war soulstorm/dow mod manager v2.1.6.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "dawn of war soulstorm/dow mod manager 1.3.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -184902,22 +184982,17 @@
           "source": "discord-detectable"
         },
         {
+          "name": "dawn of war soulstorm/dow mod manager 1.3.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
           "name": "dawn of war soulstorm/tyranidsuninstall.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "unification_bugfix/unification_configurator_1.0.0.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "dawn of war soulstorm/4gb_patch.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "soulstorm.exe",
+          "name": "dawn of war soulstorm/dow mod manager v2.1.6.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -184927,27 +185002,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "dawn of war soulstorm/dow mod manager v1.4.exe",
+          "name": "dawn of war soulstorm/4gb_patch.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "dawn of war soulstorm/graphicsconfig.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "dawn of war soulstorm/dow mod manager v2.1.9.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "dawn of war soulstorm/dow mod manager v2.3.1.0.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
-          "name": "unification_bugfix/unification configurator 1.0.2.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -185146,12 +185206,12 @@
           "source": "discord-detectable"
         },
         {
-          "name": "pc/warhammer 40000 space marine 2 - retail.exe",
+          "name": "warhammer 40000 space marine 2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "warhammer 40000 space marine 2.exe",
+          "name": "pc/warhammer 40000 space marine 2 - retail.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -185306,12 +185366,12 @@
       "name": "Warhammer: Vermintide 2",
       "executables": [
         {
-          "name": "binaries_dx12/vermintide2_dx12.exe",
+          "name": "binaries/vermintide2.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "binaries/vermintide2.exe",
+          "name": "binaries_dx12/vermintide2_dx12.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -185607,12 +185667,12 @@
       "name": "Warsow",
       "executables": [
         {
-          "name": "warsow_x64.exe",
+          "name": "warsow_x86.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "warsow_x86.exe",
+          "name": "warsow_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -185681,13 +185741,13 @@
           "source": "discord-detectable"
         },
         {
-          "name": "warzone2100.exe",
-          "os": "win32",
+          "name": "wz2100.app",
+          "os": "darwin",
           "source": "discord-detectable"
         },
         {
-          "name": "wz2100.app",
-          "os": "darwin",
+          "name": "warzone2100.exe",
+          "os": "win32",
           "source": "discord-detectable"
         }
       ]
@@ -187232,12 +187292,12 @@
       "name": "Where Winds Meet",
       "executables": [
         {
-          "name": "wwm.exe",
+          "name": "where winds meet.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "where winds meet.exe",
+          "name": "wwm.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -187918,17 +187978,17 @@
       "name": "Wildgate",
       "executables": [
         {
-          "name": "win64/nebulaclientsteam-win64-shipping.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "win64/nebulaclientegs-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "win64/nebulaclient-win64-shipping.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "win64/nebulaclientsteam-win64-shipping.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -187971,12 +188031,12 @@
       "name": "WildStar",
       "executables": [
         {
-          "name": "wildstar.exe",
+          "name": "wildstar64.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "wildstar64.exe",
+          "name": "wildstar.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -188817,12 +188877,12 @@
       "name": "Wizard101",
       "executables": [
         {
-          "name": "wizardgraphicalclient.exe",
+          "name": "wizard101.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "wizard101.exe",
+          "name": "wizardgraphicalclient.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -189036,11 +189096,6 @@
       "name": "Wolfenstein: The Old Blood",
       "executables": [
         {
-          "name": "wolfenstein the old blood/wolfoldblood_x64.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "wolfoldblood_x32.exe",
           "os": "win32",
           "source": "discord-detectable"
@@ -189052,6 +189107,11 @@
         },
         {
           "name": "wolfoldblood_x86.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "wolfenstein the old blood/wolfoldblood_x64.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -189656,12 +189716,12 @@
       "name": "World of Tanks: HEAT",
       "executables": [
         {
-          "name": "heat/bin/engine_launcher.exe",
+          "name": "wgcs_api.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "wgcs_api.exe",
+          "name": "heat/bin/engine_launcher.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -189698,7 +189758,7 @@
       "name": "World of Warcraft",
       "executables": [
         {
-          "name": "_beta_/wow.exe",
+          "name": "_ptr_/wow-64.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
@@ -189708,8 +189768,8 @@
           "source": "discord-detectable"
         },
         {
-          "name": "_retail_/world of warcraft.app",
-          "os": "darwin",
+          "name": "_beta_/wow.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
@@ -189728,8 +189788,8 @@
           "source": "discord-detectable"
         },
         {
-          "name": "_ptr_/wow-64.exe",
-          "os": "win32",
+          "name": "_retail_/world of warcraft.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -189761,8 +189821,8 @@
       "name": "World of Warcraft: Forever",
       "executables": [
         {
-          "name": "_forever_/world of warcraft.app",
-          "os": "darwin",
+          "name": "_forever_/wow.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
@@ -189771,8 +189831,8 @@
           "source": "discord-detectable"
         },
         {
-          "name": "_forever_/wow.exe",
-          "os": "win32",
+          "name": "_forever_/world of warcraft.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -190503,13 +190563,13 @@
       "name": "Wuthering Waves",
       "executables": [
         {
-          "name": "wutheringwaves.app",
+          "name": "wuthering waves.app",
           "os": "darwin",
           "source": "discord-detectable"
         },
         {
-          "name": "wuthering waves.app",
-          "os": "darwin",
+          "name": "wuthering waves.exe",
+          "os": "win32",
           "source": "discord-detectable"
         },
         {
@@ -190518,8 +190578,8 @@
           "source": "discord-detectable"
         },
         {
-          "name": "wuthering waves.exe",
-          "os": "win32",
+          "name": "wutheringwaves.app",
+          "os": "darwin",
           "source": "discord-detectable"
         }
       ]
@@ -190895,17 +190955,17 @@
       "name": "XCOM: Enemy Unknown",
       "executables": [
         {
-          "name": "win32/xcomgame.exe",
-          "os": "win32",
-          "source": "discord-detectable"
-        },
-        {
           "name": "xcomew.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
           "name": "xcomgame.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "win32/xcomgame.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -192046,12 +192106,12 @@
       "name": "Yousei Daisensou: Touhou Sangetsusei",
       "executables": [
         {
-          "name": "th128e.exe",
+          "name": "th128.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "th128.exe",
+          "name": "th128e.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
@@ -194165,12 +194225,12 @@
       "name": "マジカルバトルアリーナNEXT・幻想郷空閃姫",
       "executables": [
         {
-          "name": "mban_f.exe",
+          "name": "mban_m.exe",
           "os": "win32",
           "source": "discord-detectable"
         },
         {
-          "name": "mban_m.exe",
+          "name": "mban_f.exe",
           "os": "win32",
           "source": "discord-detectable"
         }
