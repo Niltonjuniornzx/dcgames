@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T10:07:49.327088+00:00",
+  "generated_at": "2026-12-20T10:13:53.992868+00:00",
   "source": "discord-detectable",
   "count": 25804,
   "games": [
@@ -1120,7 +1120,7 @@
     },
     {
       "id": "1583696122247913492",
-      "name": "50 Trillion Grains Of Sand",
+      "name": "50 Trillion Grains of Sand",
       "executables": []
     },
     {
@@ -9428,6 +9428,11 @@
       "executables": []
     },
     {
+      "id": "1583333191341580339",
+      "name": "ARCHIVIST: Tidy Up & Sort",
+      "executables": []
+    },
+    {
       "id": "1524626556817768530",
       "name": "Archmage Idle",
       "executables": []
@@ -15604,7 +15609,7 @@
     },
     {
       "id": "1583333399580647566",
-      "name": "Be@rbrick Heroes",
+      "name": "BE@RBRICK Heroes",
       "executables": []
     },
     {
@@ -34112,11 +34117,6 @@
     {
       "id": "1439433057688883293",
       "name": "Cowboy Life Simulator",
-      "executables": []
-    },
-    {
-      "id": "1583333191341580339",
-      "name": "Cozy Archivist Simulator",
       "executables": []
     },
     {
@@ -135498,7 +135498,28 @@
     {
       "id": "1583554024865661009",
       "name": "Rocket League Kickoff Beta",
-      "executables": []
+      "executables": [
+        {
+          "name": "rlbeta.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "rlbeta_eac_eos.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "rlbetabootstrapper.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        },
+        {
+          "name": "rlbetalauncher.exe",
+          "os": "win32",
+          "source": "discord-detectable"
+        }
+      ]
     },
     {
       "id": "1442715216004517941",
