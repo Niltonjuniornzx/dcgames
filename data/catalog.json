@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T11:44:26.567841+00:00",
+  "generated_at": "2026-12-23T11:36:28.490148+00:00",
   "source": "discord-detectable",
-  "count": 25804,
+  "count": 25871,
   "games": [
     {
       "id": "1440131275427020890",
@@ -2183,6 +2183,11 @@
       "executables": []
     },
     {
+      "id": "1585146511010959460",
+      "name": "A Sector Darkly",
+      "executables": []
+    },
+    {
       "id": "1350664946563813407",
       "name": "A Shelter Full of Cats",
       "executables": [
@@ -2638,6 +2643,11 @@
     {
       "id": "1430719456060899378",
       "name": "Abra-cooking-dabra",
+      "executables": []
+    },
+    {
+      "id": "1585147883873763460",
+      "name": "Abriss: Build to Destroy",
       "executables": []
     },
     {
@@ -3738,6 +3748,11 @@
       "executables": []
     },
     {
+      "id": "1585147364589436969",
+      "name": "AFK Throne",
+      "executables": []
+    },
+    {
       "id": "1428172280252600390",
       "name": "AFL 23",
       "executables": []
@@ -3858,6 +3873,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585147740105605170",
+      "name": "Afterlight Survival",
+      "executables": []
     },
     {
       "id": "1439433839838625814",
@@ -11293,6 +11313,11 @@
       "executables": []
     },
     {
+      "id": "1585147761911664730",
+      "name": "Astro",
+      "executables": []
+    },
+    {
       "id": "1442717181841506345",
       "name": "Astro & Suzy Go to the Beach",
       "executables": []
@@ -12929,6 +12954,11 @@
       "executables": []
     },
     {
+      "id": "1585147863392976956",
+      "name": "Back Then",
+      "executables": []
+    },
+    {
       "id": "1124357179860860978",
       "name": "Back to Bed",
       "executables": [
@@ -13272,6 +13302,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585147391462609026",
+      "name": "Backwoods Logger",
+      "executables": []
     },
     {
       "id": "1493448791188176957",
@@ -17191,6 +17226,11 @@
     {
       "id": "1445980759952457748",
       "name": "Big Fat Battle",
+      "executables": []
+    },
+    {
+      "id": "1585147636103647252",
+      "name": "Big Giant Skateboard",
       "executables": []
     },
     {
@@ -21360,6 +21400,11 @@
     {
       "id": "1445982338935951490",
       "name": "Bowling: Project - Summer Ice",
+      "executables": []
+    },
+    {
+      "id": "1585147204966940785",
+      "name": "Bowlo",
       "executables": []
     },
     {
@@ -35839,6 +35884,11 @@
       "executables": []
     },
     {
+      "id": "1585147707603812422",
+      "name": "Crusaders vs One Billion Demons",
+      "executables": []
+    },
+    {
       "id": "363431341599096842",
       "name": "Crush Crush",
       "executables": [
@@ -37482,6 +37532,11 @@
     {
       "id": "1477504375600709853",
       "name": "DAMON and BABY",
+      "executables": []
+    },
+    {
+      "id": "1585147302098509875",
+      "name": "Dan Dan the Tier List Together!",
       "executables": []
     },
     {
@@ -40972,6 +41027,11 @@
     {
       "id": "1442719582535286865",
       "name": "Defeat Me",
+      "executables": []
+    },
+    {
+      "id": "1585146031602012311",
+      "name": "DEFECT",
       "executables": []
     },
     {
@@ -44764,6 +44824,11 @@
       "executables": []
     },
     {
+      "id": "1585146786496909432",
+      "name": "DMTG",
+      "executables": []
+    },
+    {
       "id": "1124353663922618368",
       "name": "DNF Duel",
       "executables": [
@@ -45253,6 +45318,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585147672912986236",
+      "name": "DomiDomiDomino",
+      "executables": []
     },
     {
       "id": "451553701404999700",
@@ -47951,6 +48021,11 @@
       ]
     },
     {
+      "id": "1585146297386795181",
+      "name": "Drift.Wav II",
+      "executables": []
+    },
+    {
       "id": "1124352719176618125",
       "name": "Drift86",
       "executables": [
@@ -48567,6 +48642,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585147093121503293",
+      "name": "Duck Duck GOAL!",
+      "executables": []
     },
     {
       "id": "1402416974084178032",
@@ -50694,6 +50774,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585147681523769375",
+      "name": "Eat First",
+      "executables": []
     },
     {
       "id": "1439433931941347450",
@@ -57759,6 +57844,11 @@
       ]
     },
     {
+      "id": "1585147829159206974",
+      "name": "Fate/EXTRA Record",
+      "executables": []
+    },
+    {
       "id": "1439428790420897942",
       "name": "Fate/hollow ataraxia REMASTERED",
       "executables": []
@@ -57956,6 +58046,11 @@
     {
       "id": "1428183617993183262",
       "name": "Fear FA 98",
+      "executables": []
+    },
+    {
+      "id": "1585147692638666842",
+      "name": "Fear Not: Christmas Night",
       "executables": []
     },
     {
@@ -65090,6 +65185,11 @@
       "executables": []
     },
     {
+      "id": "1585146981913985136",
+      "name": "Galaxy Unwritten",
+      "executables": []
+    },
+    {
       "id": "1442712186349949031",
       "name": "Galaxy-X",
       "executables": []
@@ -65144,6 +65244,11 @@
     {
       "id": "1547456800545177730",
       "name": "Galvatein: Adventurer’s Guild",
+      "executables": []
+    },
+    {
+      "id": "1585146281679003678",
+      "name": "Gambiarra Garage",
       "executables": []
     },
     {
@@ -73796,6 +73901,11 @@
       "executables": []
     },
     {
+      "id": "1585146190566129814",
+      "name": "Hayaku! Island of Darkness",
+      "executables": []
+    },
+    {
       "id": "1440141102161199245",
       "name": "Haydee",
       "executables": []
@@ -74526,6 +74636,11 @@
       "executables": []
     },
     {
+      "id": "1585146237617709097",
+      "name": "Hell Is Other People",
+      "executables": []
+    },
+    {
       "id": "1440541635896152104",
       "name": "Hell Is Others",
       "executables": []
@@ -75032,6 +75147,11 @@
     {
       "id": "1428179925374079057",
       "name": "Helskate",
+      "executables": []
+    },
+    {
+      "id": "1585146674152734895",
+      "name": "Hendichen",
       "executables": []
     },
     {
@@ -77968,6 +78088,11 @@
       ]
     },
     {
+      "id": "1585146167443066900",
+      "name": "Hoodies Squad: Alcoholypse",
+      "executables": []
+    },
+    {
       "id": "1221337727954452521",
       "name": "Hoofobia",
       "executables": [
@@ -78821,6 +78946,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585146861608763537",
+      "name": "Houston, We Have a Spungus",
+      "executables": []
     },
     {
       "id": "1442711739748847819",
@@ -84103,6 +84233,11 @@
       ]
     },
     {
+      "id": "1585146206357557268",
+      "name": "Isekai Guardians",
+      "executables": []
+    },
+    {
       "id": "1129505097479635037",
       "name": "ISEKAI QUEST",
       "executables": [
@@ -86263,6 +86398,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585146915496927264",
+      "name": "Just Place It: Tidy Up the Cozy House",
+      "executables": []
     },
     {
       "id": "1440137737079357613",
@@ -88927,6 +89067,11 @@
       "executables": []
     },
     {
+      "id": "1585146734693056664",
+      "name": "Kitchen Tidy",
+      "executables": []
+    },
+    {
       "id": "1401142580066123836",
       "name": "Kitchen Wars",
       "executables": [
@@ -89242,6 +89387,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585146440718745680",
+      "name": "Knights & Nonsense",
+      "executables": []
     },
     {
       "id": "1437628707434004511",
@@ -90757,6 +90907,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585146545978740738",
+      "name": "Last Store on Earth",
+      "executables": []
     },
     {
       "id": "1124356728511811654",
@@ -92292,6 +92447,11 @@
       ]
     },
     {
+      "id": "1585146951262011505",
+      "name": "Let It Snow",
+      "executables": []
+    },
+    {
       "id": "1479318140767834133",
       "name": "Let Me In",
       "executables": []
@@ -92660,6 +92820,11 @@
     {
       "id": "1442719909879484486",
       "name": "Liar's Saloon",
+      "executables": []
+    },
+    {
+      "id": "1585147034153779342",
+      "name": "Lia’s Rolling Club",
       "executables": []
     },
     {
@@ -98226,6 +98391,11 @@
       ]
     },
     {
+      "id": "1585146130495316009",
+      "name": "Man and Dog",
+      "executables": []
+    },
+    {
       "id": "1124355870109741196",
       "name": "Man of the House",
       "executables": [
@@ -98314,6 +98484,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585146831023771709",
+      "name": "Manhunt 2",
+      "executables": []
     },
     {
       "id": "1224403051293708368",
@@ -102998,6 +103173,11 @@
     {
       "id": "1582971492017250335",
       "name": "Minato",
+      "executables": []
+    },
+    {
+      "id": "1585147498459172864",
+      "name": "Mind My Mines",
       "executables": []
     },
     {
@@ -109287,6 +109467,11 @@
       ]
     },
     {
+      "id": "1585146160585121954",
+      "name": "Naishitai: The parts I'm missing.",
+      "executables": []
+    },
+    {
       "id": "1437628793484218471",
       "name": "NaissanceE",
       "executables": []
@@ -111238,6 +111423,11 @@
       "executables": []
     },
     {
+      "id": "1585147162868846745",
+      "name": "Neverwake",
+      "executables": []
+    },
+    {
       "id": "1493447986414358548",
       "name": "Neverway",
       "executables": []
@@ -112013,6 +112203,11 @@
       "executables": []
     },
     {
+      "id": "1585146415057731676",
+      "name": "Night Shift Hospital",
+      "executables": []
+    },
+    {
       "id": "1440135995982090341",
       "name": "Night Shift Nurses",
       "executables": []
@@ -112079,6 +112274,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585146269372911616",
+      "name": "Nightholme",
+      "executables": []
     },
     {
       "id": "1209560200562999336",
@@ -113216,6 +113416,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585147467085905930",
+      "name": "Nobunaga Arena",
+      "executables": []
     },
     {
       "id": "1428172348304916571",
@@ -114965,6 +115170,11 @@
       ]
     },
     {
+      "id": "1585146177878495262",
+      "name": "Oh Apollo!",
+      "executables": []
+    },
+    {
       "id": "1428184926905176156",
       "name": "Oh Baby! Kart",
       "executables": []
@@ -115778,6 +115988,11 @@
     {
       "id": "1565578149314433124",
       "name": "One More Lawn",
+      "executables": []
+    },
+    {
+      "id": "1585146223613181972",
+      "name": "One More Mix",
       "executables": []
     },
     {
@@ -120463,6 +120678,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585147328405307392",
+      "name": "Pave the Universe",
+      "executables": []
     },
     {
       "id": "1552168614675746877",
@@ -127809,6 +128029,11 @@
       ]
     },
     {
+      "id": "1585146257792434318",
+      "name": "PSYKOS",
+      "executables": []
+    },
+    {
       "id": "1559416031280234557",
       "name": "PUBG Ded.Net",
       "executables": []
@@ -134904,6 +135129,11 @@
       "executables": []
     },
     {
+      "id": "1585147784082882693",
+      "name": "Road Rash",
+      "executables": []
+    },
+    {
       "id": "1569925001388363806",
       "name": "Road Rash: 30th Anniversary Edition",
       "executables": []
@@ -138604,6 +138834,11 @@
       "executables": []
     },
     {
+      "id": "1585146477573832745",
+      "name": "Sakura no Uta: To Dance Over the Cherry Blossoms",
+      "executables": []
+    },
+    {
       "id": "504030205481058304",
       "name": "Sakura Spirit",
       "executables": [
@@ -139230,6 +139465,11 @@
       "executables": []
     },
     {
+      "id": "1585147130748739584",
+      "name": "Santa's Shop Tidy Up",
+      "executables": []
+    },
+    {
       "id": "1442715851760599180",
       "name": "Santa's Speedy Quest",
       "executables": []
@@ -139738,6 +139978,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585147607607541940",
+      "name": "Scary Trucker",
+      "executables": []
     },
     {
       "id": "1349456960692682904",
@@ -141706,6 +141951,11 @@
       ]
     },
     {
+      "id": "1585147242166091836",
+      "name": "Sergeant Simulator",
+      "executables": []
+    },
+    {
       "id": "1124354290702626897",
       "name": "Serial Cleaner",
       "executables": [
@@ -141741,6 +141991,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585146700626927658",
+      "name": "Serious Bigness",
+      "executables": []
     },
     {
       "id": "1124360126577524786",
@@ -146546,6 +146801,11 @@
       "executables": []
     },
     {
+      "id": "1585146367272034435",
+      "name": "Slay the GoblinZ",
+      "executables": []
+    },
+    {
       "id": "1124357354083860490",
       "name": "Slay the Princess",
       "executables": [
@@ -149133,6 +149393,11 @@
     {
       "id": "1574636287036493837",
       "name": "Sort Them Fish",
+      "executables": []
+    },
+    {
+      "id": "1585147265452871720",
+      "name": "Sorted by Christmas",
       "executables": []
     },
     {
@@ -153906,6 +154171,11 @@
     {
       "id": "1486568827948105859",
       "name": "Steel Soul Shaper",
+      "executables": []
+    },
+    {
+      "id": "1585146628338098226",
+      "name": "Steel Wolverines: Modern Armored Combat",
       "executables": []
     },
     {
@@ -159007,6 +159277,11 @@
       "executables": []
     },
     {
+      "id": "1585147541958295642",
+      "name": "Suzy Says!",
+      "executables": []
+    },
+    {
       "id": "1428185974546108438",
       "name": "Svarog's Dream",
       "executables": []
@@ -159268,6 +159543,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585147418033266729",
+      "name": "Sweetie's Motel",
+      "executables": []
     },
     {
       "id": "1203822343336632372",
@@ -167797,6 +168077,11 @@
       "executables": []
     },
     {
+      "id": "1585146339069796533",
+      "name": "The Last Delivery Man on Earth",
+      "executables": []
+    },
+    {
       "id": "1536947899072512051",
       "name": "The Last Disease Z",
       "executables": []
@@ -168916,6 +169201,11 @@
       ]
     },
     {
+      "id": "1585147582454300722",
+      "name": "The Misprint: One in a Million Words",
+      "executables": []
+    },
+    {
       "id": "1442732534533193829",
       "name": "The MISSING: J.J. Macfield and the Island of Memories",
       "executables": []
@@ -169961,6 +170251,11 @@
     {
       "id": "1512296121232396370",
       "name": "The Remake of the End of the Greatest RPG of All Time",
+      "executables": []
+    },
+    {
+      "id": "1585147450937581679",
+      "name": "The Resilience Protocol",
       "executables": []
     },
     {
@@ -173300,6 +173595,11 @@
     {
       "id": "1552168552797310986",
       "name": "Tidy Up History",
+      "executables": []
+    },
+    {
+      "id": "1585147183328665641",
+      "name": "Tidy Up the Christmas Market",
       "executables": []
     },
     {
@@ -178978,6 +179278,11 @@
       "executables": []
     },
     {
+      "id": "1585147070438834186",
+      "name": "Trouble Party",
+      "executables": []
+    },
+    {
       "id": "1442712172336779335",
       "name": "Trouble Witches Final! Episode 01: Daughters of Amalgam",
       "executables": []
@@ -180784,6 +181089,11 @@
       "executables": []
     },
     {
+      "id": "1585146309915181137",
+      "name": "Unboxed: Idle Case Tycoon",
+      "executables": []
+    },
+    {
       "id": "1124360121301094430",
       "name": "Unboxing the Cryptic Killer",
       "executables": [
@@ -181608,6 +181918,11 @@
     {
       "id": "1485838653904392202",
       "name": "University 33",
+      "executables": []
+    },
+    {
+      "id": "1585146942575611955",
+      "name": "University Architect",
       "executables": []
     },
     {
@@ -182812,6 +183127,11 @@
       ]
     },
     {
+      "id": "1585147803993120892",
+      "name": "VALHALL",
+      "executables": []
+    },
+    {
       "id": "1124359661131399268",
       "name": "Valhalla Hills",
       "executables": [
@@ -183005,6 +183325,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585147712930717736",
+      "name": "Vampire Party",
+      "executables": []
     },
     {
       "id": "1334673895453884566",
@@ -183721,6 +184046,11 @@
     {
       "id": "1428212449521438841",
       "name": "Vibe Clicker",
+      "executables": []
+    },
+    {
+      "id": "1585146198048645251",
+      "name": "Vibe Train",
       "executables": []
     },
     {
@@ -185805,6 +186135,11 @@
     {
       "id": "1479317988095033547",
       "name": "Wardrum",
+      "executables": []
+    },
+    {
+      "id": "1585146594993512530",
+      "name": "Warehouse Catastrophe",
       "executables": []
     },
     {
@@ -188256,11 +188591,6 @@
       ]
     },
     {
-      "id": "1567751049216000121",
-      "name": "What's in the box?",
-      "executables": []
-    },
-    {
       "id": "1511211135876075612",
       "name": "What's the Password?",
       "executables": []
@@ -188284,6 +188614,11 @@
     {
       "id": "1519190787881959556",
       "name": "Whatever It Takes",
+      "executables": []
+    },
+    {
+      "id": "1567751049216000121",
+      "name": "What’s in the Box?",
       "executables": []
     },
     {
@@ -189619,7 +189954,7 @@
     },
     {
       "id": "1129505580684419184",
-      "name": "Winter Resort Simulator Season 2",
+      "name": "Winter Resort Simulator 2",
       "executables": [
         {
           "name": "winter resort simulator season 2/winterresortsimulator_season2.exe",
