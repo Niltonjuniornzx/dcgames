@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T11:36:28.490148+00:00",
+  "generated_at": "2026-12-24T11:39:47.051918+00:00",
   "source": "discord-detectable",
-  "count": 25871,
+  "count": 25882,
   "games": [
     {
       "id": "1440131275427020890",
@@ -50249,6 +50249,11 @@
       "executables": []
     },
     {
+      "id": "1585507905191420025",
+      "name": "DynoRacer: Racing & Car Tuning",
+      "executables": []
+    },
+    {
       "id": "1124353274661851156",
       "name": "Dyo",
       "executables": [
@@ -63493,6 +63498,11 @@
       "executables": []
     },
     {
+      "id": "1585507856830959747",
+      "name": "Friendgeist",
+      "executables": []
+    },
+    {
       "id": "1482578326080979030",
       "name": "Friendly Steps",
       "executables": []
@@ -72483,6 +72493,11 @@
       "executables": []
     },
     {
+      "id": "1585507882235986022",
+      "name": "Hallmoot: Manage Your Fief",
+      "executables": []
+    },
+    {
       "id": "1442715203652292731",
       "name": "Halloween Bubble Shooter",
       "executables": []
@@ -73040,6 +73055,11 @@
     {
       "id": "1442719576180920370",
       "name": "Hang Glider Simulator",
+      "executables": []
+    },
+    {
+      "id": "1440136583431848076",
+      "name": "Hangout",
       "executables": []
     },
     {
@@ -90514,11 +90534,6 @@
       "executables": []
     },
     {
-      "id": "1440136583431848076",
-      "name": "LAN Party",
-      "executables": []
-    },
-    {
       "id": "1554705074348101692",
       "name": "Land of Glarefall",
       "executables": []
@@ -91280,6 +91295,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585507874736578664",
+      "name": "Leaf Sorter Revolution",
+      "executables": []
     },
     {
       "id": "1564489852265955338",
@@ -98392,7 +98412,7 @@
     },
     {
       "id": "1585146130495316009",
-      "name": "Man and Dog",
+      "name": "Man and Dog: Small Game Hunt",
       "executables": []
     },
     {
@@ -98538,6 +98558,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585507728380395563",
+      "name": "Mansion of Oblivion",
+      "executables": []
     },
     {
       "id": "1124353926033059990",
@@ -112013,13 +112038,8 @@
       ]
     },
     {
-      "id": "1440142166360850724",
-      "name": "NieR: Automata - BECOME AS GODS Edition",
-      "executables": []
-    },
-    {
       "id": "363425276300099584",
-      "name": "NieR:Automata",
+      "name": "NieR: Automata",
       "executables": [
         {
           "name": "nierautomata.exe",
@@ -112032,6 +112052,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1440142166360850724",
+      "name": "NieR: Automata - BECOME AS GODS Edition",
+      "executables": []
     },
     {
       "id": "1124355111506952292",
@@ -118493,6 +118518,11 @@
     {
       "id": "1442726990225477773",
       "name": "Overruled",
+      "executables": []
+    },
+    {
+      "id": "1585507859817566208",
+      "name": "OVERSPRAY",
       "executables": []
     },
     {
@@ -135129,12 +135159,12 @@
       "executables": []
     },
     {
-      "id": "1585147784082882693",
-      "name": "Road Rash",
+      "id": "1569925001388363806",
+      "name": "Road Rash: 30th Anniversary Edition",
       "executables": []
     },
     {
-      "id": "1569925001388363806",
+      "id": "1585147784082882693",
       "name": "Road Rash: 30th Anniversary Edition",
       "executables": []
     },
@@ -154053,6 +154083,11 @@
       ]
     },
     {
+      "id": "1585507788635775086",
+      "name": "Steel Aces",
+      "executables": []
+    },
+    {
       "id": "1445976181135511673",
       "name": "Steel Ark",
       "executables": []
@@ -168842,6 +168877,11 @@
       ]
     },
     {
+      "id": "1585507716145741997",
+      "name": "The Long Mine",
+      "executables": []
+    },
+    {
       "id": "1124359349490434068",
       "name": "The Longest Journey",
       "executables": [
@@ -174403,6 +174443,11 @@
       ]
     },
     {
+      "id": "1585507665885270197",
+      "name": "Titan Hunters",
+      "executables": []
+    },
+    {
       "id": "1124360259054616587",
       "name": "Titan Quest",
       "executables": [
@@ -174660,6 +174705,11 @@
     {
       "id": "1515196114544885900",
       "name": "Toca Lifes Simulation",
+      "executables": []
+    },
+    {
+      "id": "1585507894072188969",
+      "name": "Todo Crew",
       "executables": []
     },
     {
@@ -181935,6 +181985,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585507839659745411",
+      "name": "Unknown Passenger 47",
+      "executables": []
     },
     {
       "id": "1395631251221647510",
