@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T11:39:47.051918+00:00",
+  "generated_at": "2026-12-25T11:37:41.541621+00:00",
   "source": "discord-detectable",
-  "count": 25882,
+  "count": 25894,
   "games": [
     {
       "id": "1440131275427020890",
@@ -48714,6 +48714,11 @@
       "executables": []
     },
     {
+      "id": "1585870426611912724",
+      "name": "Duckload",
+      "executables": []
+    },
+    {
       "id": "1446342176333365380",
       "name": "Duckoleon",
       "executables": []
@@ -62591,6 +62596,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585870139276927007",
+      "name": "FortressCraft: Phoenix",
+      "executables": []
     },
     {
       "id": "1402418566245912696",
@@ -79074,6 +79084,11 @@
       "executables": []
     },
     {
+      "id": "1585870522208485446",
+      "name": "How to Chop Down 100000 Trees",
+      "executables": []
+    },
+    {
       "id": "1519553169984589906",
       "name": "How to Destroy a City",
       "executables": []
@@ -82249,6 +82264,11 @@
     {
       "id": "1479317738072707135",
       "name": "Incremental Infinity",
+      "executables": []
+    },
+    {
+      "id": "1585870293006684270",
+      "name": "Incremental Pachinko Heaven",
       "executables": []
     },
     {
@@ -91220,6 +91240,11 @@
     {
       "id": "1538034775670005791",
       "name": "Lazy Kickers",
+      "executables": []
+    },
+    {
+      "id": "1585870206226665542",
+      "name": "Lazy River",
       "executables": []
     },
     {
@@ -100943,6 +100968,11 @@
     {
       "id": "1442732278743699546",
       "name": "Melbits World",
+      "executables": []
+    },
+    {
+      "id": "1585870495910330561",
+      "name": "Melisa",
       "executables": []
     },
     {
@@ -115306,6 +115336,11 @@
       "executables": []
     },
     {
+      "id": "1585870376473333874",
+      "name": "Oink & Coin",
+      "executables": []
+    },
+    {
       "id": "1522089683008487486",
       "name": "OK Boomer",
       "executables": []
@@ -116321,6 +116356,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1585870479061946430",
+      "name": "OneShot: The Pancake Episode",
+      "executables": []
     },
     {
       "id": "1340608666587496481",
@@ -139673,6 +139713,11 @@
       ]
     },
     {
+      "id": "1585870409918718003",
+      "name": "Saurora",
+      "executables": []
+    },
+    {
       "id": "1525714136556634173",
       "name": "Sauve le Shérif",
       "executables": []
@@ -161233,6 +161278,11 @@
       ]
     },
     {
+      "id": "1585870180578234478",
+      "name": "Tales of the Trade",
+      "executables": []
+    },
+    {
       "id": "1124353128821698660",
       "name": "Tales of Vesperia: Definitive Edition",
       "executables": [
@@ -161764,6 +161814,11 @@
     {
       "id": "1442729639893270630",
       "name": "TARTARUS",
+      "executables": []
+    },
+    {
+      "id": "1585870456383086683",
+      "name": "Task Bar & Dragons",
       "executables": []
     },
     {
@@ -181788,6 +181843,11 @@
       ]
     },
     {
+      "id": "1585870226556452955",
+      "name": "Unfriendly Friend",
+      "executables": []
+    },
+    {
       "id": "1563402165433929810",
       "name": "UNFROST",
       "executables": []
@@ -181988,7 +182048,7 @@
     },
     {
       "id": "1585507839659745411",
-      "name": "Unknown Passenger 47",
+      "name": "UNKNOWN PASSENGER 47",
       "executables": []
     },
     {
