@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T11:14:31.853414+00:00",
+  "generated_at": "2026-12-28T13:20:09.333688+00:00",
   "source": "discord-detectable",
   "count": 25894,
   "games": [
@@ -122231,11 +122231,6 @@
       "executables": []
     },
     {
-      "id": "1572462837245288650",
-      "name": "Physician Simulator",
-      "executables": []
-    },
-    {
       "id": "1428209870733053972",
       "name": "PianoGlow",
       "executables": []
@@ -124799,6 +124794,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1572462837245288650",
+      "name": "Poliklinika: Physician Simulator",
+      "executables": []
     },
     {
       "id": "1442720719514632232",
