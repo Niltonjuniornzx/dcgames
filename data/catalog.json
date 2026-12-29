@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T13:20:09.333688+00:00",
+  "generated_at": "2026-12-29T12:44:47.755636+00:00",
   "source": "discord-detectable",
   "count": 25894,
   "games": [
@@ -89866,7 +89866,7 @@
     },
     {
       "id": "1162428887066742904",
-      "name": "KovaaK's Aim Trainer",
+      "name": "KovaaK's",
       "executables": [
         {
           "name": "fpsaimtrainer/fpsaimtrainer.exe",
