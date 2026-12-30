@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T12:44:47.755636+00:00",
+  "generated_at": "2026-12-30T11:58:20.784371+00:00",
   "source": "discord-detectable",
-  "count": 25894,
+  "count": 25936,
   "games": [
     {
       "id": "1440131275427020890",
@@ -7064,6 +7064,11 @@
       ]
     },
     {
+      "id": "1587682947954376867",
+      "name": "Angelfall",
+      "executables": []
+    },
+    {
       "id": "1449235000712102049",
       "name": "Angeline Era",
       "executables": []
@@ -10476,6 +10481,11 @@
       "executables": []
     },
     {
+      "id": "1587683177772621834",
+      "name": "Ascenfell",
+      "executables": []
+    },
+    {
       "id": "492140628717731846",
       "name": "Ascension: Deckbuilding Game",
       "executables": [
@@ -13132,6 +13142,11 @@
       "executables": []
     },
     {
+      "id": "1587682935346044928",
+      "name": "Backrooms Clicker",
+      "executables": []
+    },
+    {
       "id": "1442719068447838289",
       "name": "Backrooms Horror Escape",
       "executables": []
@@ -13275,6 +13290,11 @@
     {
       "id": "1428189641093152898",
       "name": "Backrooms: Together Escape",
+      "executables": []
+    },
+    {
+      "id": "1587683285641986190",
+      "name": "Backrooms: Trapped Inside",
       "executables": []
     },
     {
@@ -20147,6 +20167,11 @@
       "executables": []
     },
     {
+      "id": "1587682803045376030",
+      "name": "Board game party",
+      "executables": []
+    },
+    {
       "id": "1543470593612193814",
       "name": "Board Game Society",
       "executables": []
@@ -21366,6 +21391,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1587683259737972917",
+      "name": "Bow Before the Horde",
+      "executables": []
     },
     {
       "id": "1501423554443481088",
@@ -25097,6 +25127,11 @@
       "executables": []
     },
     {
+      "id": "1587682871651598438",
+      "name": "Cannon Keep",
+      "executables": []
+    },
+    {
       "id": "1229415956795625522",
       "name": "Canvas of Kings",
       "executables": [
@@ -25198,6 +25233,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1587682905264627754",
+      "name": "CAPITALIUM",
+      "executables": []
     },
     {
       "id": "1443439306483044382",
@@ -28550,6 +28590,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1587683401484206241",
+      "name": "Chess for Xbox & Windows",
+      "executables": []
     },
     {
       "id": "1442737214101524595",
@@ -35889,6 +35934,11 @@
       "executables": []
     },
     {
+      "id": "1587683276452003973",
+      "name": "Crush Club",
+      "executables": []
+    },
+    {
       "id": "363431341599096842",
       "name": "Crush Crush",
       "executables": [
@@ -39653,6 +39703,11 @@
       "executables": []
     },
     {
+      "id": "1587682771763994735",
+      "name": "Dead Zone Revive",
+      "executables": []
+    },
+    {
       "id": "1124354603467685938",
       "name": "DEADBOLT",
       "executables": [
@@ -40813,6 +40868,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1587683171707912334",
+      "name": "Deep Shaft",
+      "executables": []
     },
     {
       "id": "1124355300225462392",
@@ -45473,6 +45533,11 @@
       ]
     },
     {
+      "id": "1587683035493572608",
+      "name": "Don't Drain the Lake",
+      "executables": []
+    },
+    {
       "id": "1330944997461200967",
       "name": "Don't Drop The Cake",
       "executables": [
@@ -46066,6 +46131,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1587683309100597480",
+      "name": "DOPAGAKI FINAL FLASH",
+      "executables": []
     },
     {
       "id": "1428175409044000818",
@@ -48646,6 +48716,11 @@
     {
       "id": "1585147093121503293",
       "name": "Duck Duck GOAL!",
+      "executables": []
+    },
+    {
+      "id": "1587683349898731673",
+      "name": "Duck Factory",
       "executables": []
     },
     {
@@ -52691,6 +52766,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1587683443251347516",
+      "name": "Endlight",
+      "executables": []
     },
     {
       "id": "1248682906625376317",
@@ -59531,6 +59611,11 @@
       ]
     },
     {
+      "id": "1587682959207436288",
+      "name": "Find All 10: Greece",
+      "executables": []
+    },
+    {
       "id": "1402456207561592977",
       "name": "FIND ALL 2: Middle Ages",
       "executables": [
@@ -60263,6 +60348,11 @@
     {
       "id": "1439429973587923126",
       "name": "Fishing Sim World: Pro Tour",
+      "executables": []
+    },
+    {
+      "id": "1587682828320252046",
+      "name": "Fishing Star: World Tour",
       "executables": []
     },
     {
@@ -65274,6 +65364,11 @@
     {
       "id": "1511211194386743396",
       "name": "Gambit",
+      "executables": []
+    },
+    {
+      "id": "1587683268709449728",
+      "name": "Gamble Taker",
       "executables": []
     },
     {
@@ -73926,6 +74021,11 @@
       "executables": []
     },
     {
+      "id": "1587683159800029357",
+      "name": "Hay in a Needlestack",
+      "executables": []
+    },
+    {
       "id": "1562315297011138652",
       "name": "Hay! One Billion!",
       "executables": []
@@ -76232,6 +76332,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1587683228536283300",
+      "name": "Hexfire",
+      "executables": []
     },
     {
       "id": "1245376289326497792",
@@ -79086,6 +79191,11 @@
     {
       "id": "1585870522208485446",
       "name": "How to Chop Down 100000 Trees",
+      "executables": []
+    },
+    {
+      "id": "1587683118855360562",
+      "name": "How to Christmas",
       "executables": []
     },
     {
@@ -82766,6 +82876,11 @@
       "executables": []
     },
     {
+      "id": "1587682761215312044",
+      "name": "Infinite Rails",
+      "executables": []
+    },
+    {
       "id": "1532236548001632316",
       "name": "Infinite Ruins",
       "executables": []
@@ -86334,6 +86449,11 @@
       ]
     },
     {
+      "id": "1587683427207872553",
+      "name": "Just Dig",
+      "executables": []
+    },
+    {
       "id": "1565576761285148804",
       "name": "Just Dying",
       "executables": []
@@ -87829,6 +87949,11 @@
     {
       "id": "1442729646708887653",
       "name": "KiKi KaiKai",
+      "executables": []
+    },
+    {
+      "id": "1587683216905736336",
+      "name": "Kill Fee",
       "executables": []
     },
     {
@@ -101013,6 +101138,11 @@
       "executables": []
     },
     {
+      "id": "1587683317371900095",
+      "name": "Melt Antarctica",
+      "executables": []
+    },
+    {
       "id": "1563402107564982353",
       "name": "Meltdown Crew",
       "executables": []
@@ -101497,6 +101627,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1587683005713883357",
+      "name": "Merry Nightmares",
+      "executables": []
     },
     {
       "id": "1527538710185377864",
@@ -105980,6 +106115,11 @@
       ]
     },
     {
+      "id": "1587682849069338726",
+      "name": "Monster Strike",
+      "executables": []
+    },
+    {
       "id": "1207114006146457760",
       "name": "Monster Tiles TD",
       "executables": [
@@ -107227,6 +107367,11 @@
     {
       "id": "1442717052807938211",
       "name": "Mounted Knights Battle: Medieval Warrior Honor Simulator",
+      "executables": []
+    },
+    {
+      "id": "1587682710451912784",
+      "name": "Mourning Tide",
       "executables": []
     },
     {
@@ -111956,6 +112101,11 @@
       ]
     },
     {
+      "id": "1587683331355443292",
+      "name": "Nice Try, Officer!",
+      "executables": []
+    },
+    {
       "id": "1124352652956942416",
       "name": "Niche: A Genetics Survival Game",
       "executables": [
@@ -116038,6 +116188,11 @@
     {
       "id": "1580072442674679850",
       "name": "One More Depth",
+      "executables": []
+    },
+    {
+      "id": "1587683067168817243",
+      "name": "ONE MORE DIVE",
       "executables": []
     },
     {
@@ -121135,6 +121290,11 @@
       ]
     },
     {
+      "id": "1587683388049989643",
+      "name": "Peel the Earth",
+      "executables": []
+    },
+    {
       "id": "1187756450412494948",
       "name": "Peeping Dorm Manager",
       "executables": [
@@ -122636,6 +122796,11 @@
     {
       "id": "1524263998000992437",
       "name": "Pimbolas",
+      "executables": []
+    },
+    {
+      "id": "1587683236488679556",
+      "name": "Pimple Pop",
       "executables": []
     },
     {
@@ -127353,6 +127518,11 @@
     {
       "id": "1440135518036955196",
       "name": "Project Saturn",
+      "executables": []
+    },
+    {
+      "id": "1587682970792231146",
+      "name": "PROJECT SENA",
       "executables": []
     },
     {
@@ -134407,6 +134577,11 @@
       "executables": []
     },
     {
+      "id": "1587683248279126348",
+      "name": "Rigor Movers",
+      "executables": []
+    },
+    {
       "id": "1442727732109775009",
       "name": "RIGS: Mechanized Combat League",
       "executables": []
@@ -135582,6 +135757,11 @@
     {
       "id": "1442730182325829823",
       "name": "RobotRiot: Hyper Edition",
+      "executables": []
+    },
+    {
+      "id": "1587683420291600494",
+      "name": "RObotzi Rocket Sleigh",
       "executables": []
     },
     {
@@ -147664,6 +147844,11 @@
       "executables": []
     },
     {
+      "id": "1587682883219366010",
+      "name": "Smoke & Lottery Simulator",
+      "executables": []
+    },
+    {
       "id": "1442731746893369498",
       "name": "Smoke and Sacrifice",
       "executables": []
@@ -153584,6 +153769,11 @@
       "executables": []
     },
     {
+      "id": "1587683105240785027",
+      "name": "Starlit Archive: Idle Collector",
+      "executables": []
+    },
+    {
       "id": "1440541475405303819",
       "name": "Starlit KART Racing",
       "executables": []
@@ -157034,6 +157224,11 @@
     {
       "id": "1442737549268484117",
       "name": "Summertime Madness",
+      "executables": []
+    },
+    {
+      "id": "1587683293053059072",
+      "name": "Summit's Wrong",
       "executables": []
     },
     {
@@ -166321,6 +166516,11 @@
       "executables": []
     },
     {
+      "id": "1587683410267218062",
+      "name": "The Final Gold",
+      "executables": []
+    },
+    {
       "id": "1442728206494072862",
       "name": "The Final Round",
       "executables": []
@@ -171904,6 +172104,11 @@
     {
       "id": "1445992094840782920",
       "name": "The Use of Life",
+      "executables": []
+    },
+    {
+      "id": "1587683021790904441",
+      "name": "The Usual, Please",
       "executables": []
     },
     {
@@ -191662,6 +191867,11 @@
     {
       "id": "1577173469949599824",
       "name": "Worm Capitalist",
+      "executables": []
+    },
+    {
+      "id": "1587683376352067757",
+      "name": "Worm Harvest",
       "executables": []
     },
     {
