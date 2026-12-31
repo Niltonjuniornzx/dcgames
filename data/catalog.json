@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T11:58:20.784371+00:00",
+  "generated_at": "2026-12-31T12:27:23.291413+00:00",
   "source": "discord-detectable",
-  "count": 25936,
+  "count": 25977,
   "games": [
     {
       "id": "1440131275427020890",
@@ -2354,6 +2354,11 @@
     {
       "id": "1445982799181119590",
       "name": "A Thousand Cloys",
+      "executables": []
+    },
+    {
+      "id": "1588045249815511101",
+      "name": "A Thousand Stamps",
       "executables": []
     },
     {
@@ -5433,6 +5438,11 @@
     {
       "id": "1445982395055738901",
       "name": "Alice Through the Looking Glass",
+      "executables": []
+    },
+    {
+      "id": "1588044946013823066",
+      "name": "Alice's Desktop Adventure",
       "executables": []
     },
     {
@@ -13971,6 +13981,11 @@
       "executables": []
     },
     {
+      "id": "1588045021410500740",
+      "name": "Ballpark Champions: Japanese Baseball Club Manager",
+      "executables": []
+    },
+    {
       "id": "1442716536585584650",
       "name": "Balls Bombs",
       "executables": []
@@ -16425,6 +16440,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1588045110992703679",
+      "name": "Behopper",
+      "executables": []
     },
     {
       "id": "1468447933463531520",
@@ -20757,6 +20777,11 @@
     {
       "id": "1442713697444171839",
       "name": "BookyPets Legends",
+      "executables": []
+    },
+    {
+      "id": "1588045463917961308",
+      "name": "Boom and Bust: A Minister’s Dilemma",
       "executables": []
     },
     {
@@ -29607,6 +29632,11 @@
       "executables": []
     },
     {
+      "id": "1588045298796859473",
+      "name": "Cinder Vigil",
+      "executables": []
+    },
+    {
       "id": "1124353624076726303",
       "name": "Cinderella Phenomenon",
       "executables": [
@@ -34176,6 +34206,11 @@
     {
       "id": "1445976610825175214",
       "name": "Courier Simulator",
+      "executables": []
+    },
+    {
+      "id": "1588044686231339128",
+      "name": "Cousin's Playtime",
       "executables": []
     },
     {
@@ -41486,7 +41521,7 @@
     },
     {
       "id": "1379852275454836837",
-      "name": "deltarune",
+      "name": "DELTARUNE",
       "executables": [
         {
           "name": "deltarune/deltarune.exe",
@@ -45632,6 +45667,11 @@
       "executables": []
     },
     {
+      "id": "1588045391629254807",
+      "name": "Don't Let Them Land Inc.",
+      "executables": []
+    },
+    {
       "id": "1196891653160571040",
       "name": "Don't Look Away",
       "executables": [
@@ -47133,6 +47173,11 @@
       "executables": []
     },
     {
+      "id": "1588044853965623357",
+      "name": "Dragon Up! Together",
+      "executables": []
+    },
+    {
       "id": "1442733778949771284",
       "name": "Dragon Warrior II",
       "executables": []
@@ -47194,6 +47239,11 @@
     {
       "id": "1442719622020468819",
       "name": "Dragon's Dungeon",
+      "executables": []
+    },
+    {
+      "id": "1588045212838662155",
+      "name": "Dragon's Keep: Tidy Up the Treasure!",
       "executables": []
     },
     {
@@ -47336,6 +47386,11 @@
     {
       "id": "1577173700938309793",
       "name": "Drain It All",
+      "executables": []
+    },
+    {
+      "id": "1588045421308158043",
+      "name": "Drain The Pool!",
       "executables": []
     },
     {
@@ -64293,6 +64348,11 @@
       "executables": []
     },
     {
+      "id": "1588045482524152040",
+      "name": "Frutiger Sportsplex",
+      "executables": []
+    },
+    {
       "id": "1442715551381327942",
       "name": "FS Sandbox",
       "executables": []
@@ -75832,6 +75892,11 @@
       "executables": []
     },
     {
+      "id": "1588045535447617576",
+      "name": "Hero Making Tycoon",
+      "executables": []
+    },
+    {
       "id": "1441994785274593433",
       "name": "Hero Realms",
       "executables": []
@@ -80162,6 +80227,11 @@
       ]
     },
     {
+      "id": "1588045516913119472",
+      "name": "Hırt Simulator",
+      "executables": []
+    },
+    {
       "id": "425454053795823626",
       "name": "I Am Alive",
       "executables": [
@@ -83449,6 +83519,11 @@
       ]
     },
     {
+      "id": "1588045508746809477",
+      "name": "INTAKE",
+      "executables": []
+    },
+    {
       "id": "1428175811625619528",
       "name": "Interaction Isn't Explicit.",
       "executables": []
@@ -86275,6 +86350,11 @@
       ]
     },
     {
+      "id": "1588045122673836135",
+      "name": "Just Another Soldier",
+      "executables": []
+    },
+    {
       "id": "1442716879473872916",
       "name": "Just Bricks",
       "executables": []
@@ -87889,6 +87969,11 @@
       "executables": []
     },
     {
+      "id": "1588045238587367514",
+      "name": "Kicked Out",
+      "executables": []
+    },
+    {
       "id": "1440541489808801882",
       "name": "KID A MNESIA EXHIBITION",
       "executables": []
@@ -87949,6 +88034,11 @@
     {
       "id": "1442729646708887653",
       "name": "KiKi KaiKai",
+      "executables": []
+    },
+    {
+      "id": "1588045169436131398",
+      "name": "Kill A Million Zombies",
       "executables": []
     },
     {
@@ -89184,6 +89274,11 @@
       "executables": []
     },
     {
+      "id": "1588045038443561091",
+      "name": "Kiosco Simulator",
+      "executables": []
+    },
+    {
       "id": "1337966247425474641",
       "name": "Kiosk",
       "executables": [
@@ -90348,6 +90443,11 @@
     {
       "id": "1442731172693151826",
       "name": "Kwaidan: Azuma Manor Story",
+      "executables": []
+    },
+    {
+      "id": "1588045291007905863",
+      "name": "KYIV 2027",
       "executables": []
     },
     {
@@ -94139,6 +94239,11 @@
       "executables": []
     },
     {
+      "id": "1588045349006745650",
+      "name": "Little Shit Farm",
+      "executables": []
+    },
+    {
       "id": "1428185423028420659",
       "name": "Little Sim World",
       "executables": []
@@ -94236,6 +94341,11 @@
     {
       "id": "1440541911138959421",
       "name": "Live A Live",
+      "executables": []
+    },
+    {
+      "id": "1588045284448145569",
+      "name": "Live on TV!",
       "executables": []
     },
     {
@@ -100536,6 +100646,11 @@
     {
       "id": "1444892190181429301",
       "name": "Medal of Honor: Allied Assault - War Chest",
+      "executables": []
+    },
+    {
+      "id": "1588045560034754631",
+      "name": "Medarot Classics Plus: Kabuto Version",
       "executables": []
     },
     {
@@ -118737,6 +118852,11 @@
       "executables": []
     },
     {
+      "id": "1588045494075129876",
+      "name": "Overtime Is Mandatory",
+      "executables": []
+    },
+    {
       "id": "1440134641037213726",
       "name": "OverTrip",
       "executables": []
@@ -124193,6 +124313,11 @@
     {
       "id": "1440137669366513684",
       "name": "Plastic Battlegrounds",
+      "executables": []
+    },
+    {
+      "id": "1588045370133585991",
+      "name": "Plastic Ocean",
       "executables": []
     },
     {
@@ -136522,6 +136647,11 @@
       "executables": []
     },
     {
+      "id": "1588045579970416724",
+      "name": "Rolled Out!",
+      "executables": []
+    },
+    {
       "id": "1124354763941752882",
       "name": "Roller Champions",
       "executables": [
@@ -139674,6 +139804,11 @@
       "executables": []
     },
     {
+      "id": "1588044893647798382",
+      "name": "Sanitarium Enhanced",
+      "executables": []
+    },
+    {
       "id": "1124360436737917018",
       "name": "Sansar",
       "executables": [
@@ -140856,6 +140991,11 @@
       "executables": []
     },
     {
+      "id": "1588045080282009731",
+      "name": "Scrap Together",
+      "executables": []
+    },
+    {
       "id": "1124359333996679339",
       "name": "Scrapnaut",
       "executables": [
@@ -141958,8 +142098,18 @@
       "executables": []
     },
     {
+      "id": "1588045233919099072",
+      "name": "Semaphore",
+      "executables": []
+    },
+    {
       "id": "1582246638695743509",
       "name": "Send More Men",
+      "executables": []
+    },
+    {
+      "id": "1588045316710596739",
+      "name": "Sendokai Champions: Rising Senkun",
       "executables": []
     },
     {
@@ -147051,6 +147201,11 @@
       ]
     },
     {
+      "id": "1588045050699317268",
+      "name": "Slavs: Tribes at War",
+      "executables": []
+    },
+    {
       "id": "1479318274641629337",
       "name": "Slay All Bosses: Idle",
       "executables": []
@@ -148338,6 +148493,11 @@
     {
       "id": "1442730806001795114",
       "name": "Snoopy",
+      "executables": []
+    },
+    {
+      "id": "1588045099278012540",
+      "name": "Snoutbreak",
       "executables": []
     },
     {
@@ -153967,6 +154127,11 @@
       ]
     },
     {
+      "id": "1588044759136477225",
+      "name": "Startup!",
+      "executables": []
+    },
+    {
       "id": "1373268861050163334",
       "name": "StarVaders",
       "executables": [
@@ -159289,6 +159454,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1588045545845555290",
+      "name": "Survivalcraft 2",
+      "executables": []
     },
     {
       "id": "1124359642097664121",
@@ -173898,6 +174068,11 @@
       "executables": []
     },
     {
+      "id": "1588045275375603873",
+      "name": "Tidy Up the Cars Together",
+      "executables": []
+    },
+    {
       "id": "1585147183328665641",
       "name": "Tidy Up the Christmas Market",
       "executables": []
@@ -174545,6 +174720,11 @@
     {
       "id": "1442718109076033556",
       "name": "Tiny Speedster",
+      "executables": []
+    },
+    {
+      "id": "1588045187110801551",
+      "name": "Tiny Standup",
       "executables": []
     },
     {
@@ -175732,6 +175912,11 @@
     {
       "id": "1559415932915556423",
       "name": "Too Deep To Quit",
+      "executables": []
+    },
+    {
+      "id": "1588045262884970586",
+      "name": "Too Deep, Too Greedily",
       "executables": []
     },
     {
@@ -185778,6 +185963,11 @@
       "executables": []
     },
     {
+      "id": "1588045522764038195",
+      "name": "W4IFU Station",
+      "executables": []
+    },
+    {
       "id": "1477144115832426586",
       "name": "Wabisabi SushiDerby",
       "executables": []
@@ -185888,6 +186078,11 @@
     {
       "id": "1571012299135787069",
       "name": "Wait, They Can Climb?!",
+      "executables": []
+    },
+    {
+      "id": "1588045067044655106",
+      "name": "Wakefolk",
       "executables": []
     },
     {
@@ -189254,6 +189449,11 @@
     {
       "id": "1442715261613641850",
       "name": "Whispered Flight",
+      "executables": []
+    },
+    {
+      "id": "1588044923414777876",
+      "name": "Whispers From Below",
       "executables": []
     },
     {
@@ -193825,6 +194025,11 @@
     {
       "id": "1428189415234342932",
       "name": "you're just imagining it",
+      "executables": []
+    },
+    {
+      "id": "1588044717541826560",
+      "name": "You're Nuts!",
       "executables": []
     },
     {
