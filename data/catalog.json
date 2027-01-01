@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T12:27:23.291413+00:00",
+  "generated_at": "2027-01-01T12:55:35.342100+00:00",
   "source": "discord-detectable",
-  "count": 25977,
+  "count": 25978,
   "games": [
     {
       "id": "1440131275427020890",
@@ -37621,7 +37621,7 @@
     },
     {
       "id": "1585147302098509875",
-      "name": "Dan Dan the Tier List Together!",
+      "name": "DAN DAN THE TIER LIST TOGETHER!",
       "executables": []
     },
     {
@@ -100650,7 +100650,7 @@
     },
     {
       "id": "1588045560034754631",
-      "name": "Medarot Classics Plus: Kabuto Version",
+      "name": "Medarot Classics Plus Kabuto Version",
       "executables": []
     },
     {
@@ -109604,6 +109604,11 @@
           "source": "discord-detectable"
         }
       ]
+    },
+    {
+      "id": "1588407147669225596",
+      "name": "Mystery Avatar Tiles",
+      "executables": []
     },
     {
       "id": "1495261385590837248",
