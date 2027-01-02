@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T12:55:35.342100+00:00",
+  "generated_at": "2027-01-02T11:35:34.168398+00:00",
   "source": "discord-detectable",
-  "count": 25978,
+  "count": 25988,
   "games": [
     {
       "id": "1440131275427020890",
@@ -104,6 +104,11 @@
     {
       "id": "1442715382325706812",
       "name": "1 Square",
+      "executables": []
+    },
+    {
+      "id": "1588769574642384927",
+      "name": "1,000,000 Zombies",
       "executables": []
     },
     {
@@ -236,6 +241,11 @@
     {
       "id": "1428211639844606004",
       "name": "100 Cats Lost in Japan Find & Color",
+      "executables": []
+    },
+    {
+      "id": "1588769265866248272",
+      "name": "100 Cats Lost in Russia Find & Color",
       "executables": []
     },
     {
@@ -12247,6 +12257,11 @@
     {
       "id": "1468444784115974276",
       "name": "Auto Snakes in Outer Space",
+      "executables": []
+    },
+    {
+      "id": "1588769585044398241",
+      "name": "Auto Supply Simulator",
       "executables": []
     },
     {
@@ -38031,6 +38046,11 @@
       "executables": []
     },
     {
+      "id": "1585146786496909432",
+      "name": "Dark Machine: The Game",
+      "executables": []
+    },
+    {
       "id": "1124359368255746129",
       "name": "Dark Messiah of Might & Magic Multi-Player",
       "executables": [
@@ -44916,11 +44936,6 @@
     {
       "id": "1440140067124547604",
       "name": "DmC: Devil May Cry - Definitive Edition",
-      "executables": []
-    },
-    {
-      "id": "1585146786496909432",
-      "name": "DMTG",
       "executables": []
     },
     {
@@ -59789,6 +59804,11 @@
       "executables": []
     },
     {
+      "id": "1588769519906725919",
+      "name": "Find The Needle Together",
+      "executables": []
+    },
+    {
       "id": "1560140575108374538",
       "name": "Find the Needle: One in Ten Million",
       "executables": []
@@ -61552,6 +61572,11 @@
     {
       "id": "1440130496230195435",
       "name": "FOAMSTARS",
+      "executables": []
+    },
+    {
+      "id": "1588769608637222933",
+      "name": "FOB Thunder",
       "executables": []
     },
     {
@@ -81434,6 +81459,11 @@
     {
       "id": "1440135174284382258",
       "name": "Idle Tower Defense",
+      "executables": []
+    },
+    {
+      "id": "1588769541528490105",
+      "name": "Idle War Legion: WW2",
       "executables": []
     },
     {
@@ -106470,6 +106500,11 @@
       "executables": []
     },
     {
+      "id": "1588769344156991602",
+      "name": "Moon Runner",
+      "executables": []
+    },
+    {
       "id": "1565578132029710356",
       "name": "Moon Sweepers",
       "executables": []
@@ -121052,7 +121087,7 @@
     },
     {
       "id": "1439431303278760017",
-      "name": "PAW Patrol Mighty Pups: Save Adventure Bay!",
+      "name": "Paw Patrol Mighty Pups: Save Adventure Bay!",
       "executables": []
     },
     {
@@ -130234,6 +130269,11 @@
     {
       "id": "1442733468244246608",
       "name": "Rad TV",
+      "executables": []
+    },
+    {
+      "id": "1588769398641135676",
+      "name": "RadCity",
       "executables": []
     },
     {
@@ -162510,6 +162550,11 @@
       "executables": []
     },
     {
+      "id": "1588769654032048218",
+      "name": "TBC: Task Bar Chronicle",
+      "executables": []
+    },
+    {
       "id": "1510483737685655632",
       "name": "TBH: Task Bar Hero",
       "executables": []
@@ -168565,6 +168610,11 @@
     {
       "id": "1442733279341182986",
       "name": "The Last Door: Complete Edition",
+      "executables": []
+    },
+    {
+      "id": "1588769686693224602",
+      "name": "The Last Elevator",
       "executables": []
     },
     {
